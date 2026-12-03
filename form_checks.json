@@ -533,6 +533,13 @@
    "status": "done",
    "checked_at": "2026-12-04T00:04:00+09:00",
    "label": "안성시청(안녕안성)2026 안성시 SNS 만족도 조사 · 네이버페이 2만 5·1만 5·메가커피 100명"
+  },
+  "bucheon_official_1204": {
+   "done": true,
+   "status": "done",
+   "checked_at": "2026-12-04T00:35:00+09:00",
+   "label": "@bucheon_official 부천시 · 2026 부천 10대 뉴스 투표 · 컴포즈 자몽허니블랙티 50명 (12/4 00:35 네이버폼 제출 완료)",
+   "post": "https://form.naver.com/response/HjXHxmEm395"
   }
  },
  "win_checks": {
