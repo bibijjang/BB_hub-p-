@@ -503,6 +503,36 @@
    "status": "done",
    "checked_at": "2026-12-04T00:03:41+09:00",
    "label": "@ulsancity · 울산광역시 간절곶 소망우체통 2027 새해 소원 · 피자헛·BBQ 20명"
+  },
+  "mfds_korea_1203": {
+   "skipped": true,
+   "status": "skipped",
+   "checked_at": "2026-12-04T00:00:00+09:00",
+   "label": "식품의약품안전처 · 영양표시 퀴즈 · 메가커피 5천 원 60명"
+  },
+  "daegucity_official_1203": {
+   "skipped": true,
+   "status": "skipped",
+   "checked_at": "2026-12-04T00:01:00+09:00",
+   "label": "@daegucity_official · 대구광역시SNS 만족도 조사 · 메가커피 아메리카노 100명"
+  },
+  "hf_365_1208": {
+   "skipped": true,
+   "status": "skipped",
+   "checked_at": "2026-12-04T00:02:00+09:00",
+   "label": "한국주택금융공사HF 365 금융사기 예방수칙 댓글 · 투썸 아메리카노 100명"
+  },
+  "kspo_valuequest_1208": {
+   "skipped": true,
+   "status": "skipped",
+   "checked_at": "2026-12-04T00:03:00+09:00",
+   "label": "국민체육진흥공단 KSPO나와 닮은 핵심가치 찾기 · 모바일 커피 5천 200명"
+  },
+  "anseong_city_1214": {
+   "done": true,
+   "status": "done",
+   "checked_at": "2026-12-04T00:04:00+09:00",
+   "label": "안성시청(안녕안성)2026 안성시 SNS 만족도 조사 · 네이버페이 2만 5·1만 5·메가커피 100명"
   }
  },
  "win_checks": {
