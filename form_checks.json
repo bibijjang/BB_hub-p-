@@ -573,6 +573,31 @@
    "status": "done",
    "checked_at": "2026-12-04T10:34:30+09:00",
    "label": "순천시립도서관 이용자 만족도 · 다이소 5천 200명 · 12/15"
+  },
+  "junggu_sunsin_1220": {
+   "done": true,
+   "checked_at": "2026-12-04T11:21:17+09:00",
+   "label": "@junggu4u · 중구 충무로프렌즈 「순신의 동작에 한마디」 · 투썸 아메리카노 500명"
+  },
+  "junggu_samhaengsi_1220": {
+   "done": true,
+   "checked_at": "2026-12-04T11:21:17+09:00",
+   "label": "@junggu4u · 중구 「이순신·고복희 삼행시 짓기」 · 투썸 아메리카노 500명"
+  },
+  "gyeyang_tour_1216": {
+   "done": true,
+   "checked_at": "2026-12-04T11:21:17+09:00",
+   "label": "인천 계양구 관광 활성화 설문 · 네이버페이 1만 100명+투썸 200명"
+  },
+  "mois_homepage_1206": {
+   "done": true,
+   "checked_at": "2026-12-04T11:21:17+09:00",
+   "label": "행정안전부 대표 홈페이지 이용자 만족도 · 커피 1만원권 200명"
+  },
+  "junggu_gwangjang_1220": {
+   "done": true,
+   "checked_at": "2026-12-04T11:21:17+09:00",
+   "label": "@junggu4u · 2026 중구 소식지 「중구광장」 구민 만족도 · 이디야 100명"
   }
  },
  "win_checks": {
