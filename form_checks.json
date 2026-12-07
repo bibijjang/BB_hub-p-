@@ -1525,6 +1525,14 @@
    "acct": "국회예산정책처",
    "post": "https://www.nabo.go.kr/ko/notice/noticeView.do?idx=9576",
    "note": "12/2 발표 30명 휴대전화 끝 4자리에 1444 없음"
+  },
+  "dongdaemun_sns_1207": {
+   "status": "lose",
+   "checked_at": "2026-12-07T18:12:11+09:00",
+   "label": "동대문구청 · SNS 만족도 이벤트",
+   "acct": "동대문구청",
+   "post": "https://seoulzine.com/15158",
+   "note": "12/7 발표 200명 명단(닉네임·번호 뒤4자리)에 1444 없음 — 서울진 정리 기준, 구청 블로그 원문 확인 권장"
   }
  }
 }
