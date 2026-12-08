@@ -1610,6 +1610,27 @@
    "acct": "동대문구청",
    "post": "https://seoulzine.com/15158",
    "note": "12/7 발표 200명 명단(닉네임·번호 뒤4자리)에 1444 없음 — 서울진 정리 기준, 구청 블로그 원문 확인 권장"
+  },
+  "brita_1208": {
+   "status": "win",
+   "checked_at": "2026-12-08T18:20:00+09:00",
+   "label": "@brita.korea_official · 꿀잠연구소 팝업 소문내기",
+   "acct": "@brita.korea_official",
+   "post": "https://www.instagram.com/p/DgHYebHThL_/"
+  },
+  "brita_1202b": {
+   "status": "lose",
+   "checked_at": "2026-12-08T18:20:00+09:00",
+   "label": "브리타 리프레시 순간 공유",
+   "acct": "@brita.korea_official",
+   "post": "https://www.instagram.com/brita.korea_official/reel/DgJ263qT3dt/"
+  },
+  "gmac_gcf_1207": {
+   "status": "lose",
+   "checked_at": "2026-12-08T18:20:00+09:00",
+   "label": "김포미디어아트센터 · 개관 2주년 이벤트",
+   "acct": "@gmac.gcf",
+   "post": "https://www.gcf.or.kr/gmac/pst/view.do?pst_id=gmac_notice&pst_sn=65"
   }
  }
 }
