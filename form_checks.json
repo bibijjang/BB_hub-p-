@@ -1,1664 +1,1674 @@
 {
- "checked": {
-  "muju_county_1127": {
-   "done": true,
-   "checked_at": "2026-11-24T14:27:06+09:00",
-   "label": "@muju_county · 무주군친구 태그 인증 · 커피 기프티콘 1만 10명"
-  },
-  "gamtanroad_1126": {
-   "done": true,
-   "checked_at": "2026-11-24T14:27:15+09:00",
-   "label": "@gamtanroad · 감탄로드유형 테스트 · 유형별 2만 상품권 총 40명"
-  },
-  "balance.go.kr_1209": {
-   "done": true,
-   "checked_at": "2026-11-24T14:27:23+09:00",
-   "label": "@balance.go.kr · 지방시대위원회엑스포 소문내기 · 네이버페이 5천 40명"
-  },
-  "yeongsan_river_1130": {
-   "done": true,
-   "checked_at": "2026-11-24T14:27:30+09:00",
-   "label": "@yeongsan_river · 영산강유역환경청최우수 콘텐츠 투표 · 네페 1만 30명"
-  },
-  "yeonjegu.kr_1209": {
-   "done": true,
-   "checked_at": "2026-11-24T14:27:54+09:00",
-   "label": "@yeonjegu.kr · 연제구홈페이지 의견 · 텐퍼센트 아메 2잔 150명"
-  },
-  "gcaf19_1201": {
-   "done": true,
-   "checked_at": "2026-11-24T14:39:32+09:00",
-   "label": "@gcaf19 · 경남문화예술진흥원2026 예술로 기억하다 · 아메 2잔 20명"
-  },
-  "incheon_waterworks_1130": {
-   "done": true,
-   "checked_at": "2026-11-24T14:41:35+09:00",
-   "label": "@incheon_waterworks · 인천상수도사업본부하리·수리 숨은 메시지 · 네페 5천 20명"
-  },
-  "ifez.korea_1127": {
-   "done": true,
-   "checked_at": "2026-11-24T14:43:22+09:00",
-   "label": "@ifez.korea · 인천경제자유구역청11월 IFEZ의 미래를 맞혀라 · 네페 5천 30명"
-  },
-  "incheon_gov_1126": {
-   "done": true,
-   "checked_at": "2026-11-24T14:46:37+09:00",
-   "label": "@incheon_gov · 인천광역시G20 정상에게 인천을 추천한다면 · 메가커피 100명"
-  },
-  "jngj_gwangju_1220": {
-   "done": true,
-   "checked_at": "2026-11-24T14:51:11+09:00",
-   "label": "@jngj_gwangju · 전남광주통합특별시반도체 메가클러스터 · 온누리 3만 100명"
-  },
-  "kdhc_on_1124": {
-   "done": true,
-   "checked_at": "2026-11-24T14:54:51+09:00",
-   "label": "@kdhc_on · 한국지역난방공사우리집 겨울나기 꿀팁 · 도미노피자 10명"
-  },
-  "nhamundi.official_1130": {
-   "done": true,
-   "checked_at": "2026-11-24T14:57:35+09:00",
-   "label": "@nhamundi.official · NH-Amundi자산운용NH올원더풀 1주년 축하 · 배민 5천 50명"
-  },
-  "gjbukgu_1206": {
-   "done": true,
-   "checked_at": "2026-11-24T15:03:40+09:00",
-   "label": "@gjbukgu · 광주 북구캐릭터 이름 맞히기 · 네이버페이 5천 100명"
-  },
-  "gwangmyeong_official_1124": {
-   "done": true,
-   "checked_at": "2026-11-24T15:06:23+09:00",
-   "label": "@gwangmyeong_official · 광명시광명소식 만족도 · 아메리카노 400명"
-  },
-  "travelhc_official_1124": {
-   "done": true,
-   "checked_at": "2026-11-24T15:07:48+09:00",
-   "label": "@travelhc_official · 합천군나의 합천 여행 스타일 · 투썸 아메 45명"
-  },
-  "kicece.or.kr_1124": {
-   "done": true,
-   "checked_at": "2026-11-24T15:15:56+09:00",
-   "label": "@kicece.or.kr · 영유아보육·교육진흥원하반기 SNS 만족도 · 투썸 아이스아메 100명"
-  },
-  "seoulnationalcemetery_1127": {
-   "skipped": true,
-   "status": "skipped",
-   "checked_at": "2026-11-24T16:56:09+09:00",
-   "label": "@seoulnationalcemetery · 국립서울현충원순국선열의 날 감사 댓글 · 커피 5천"
-  },
-  "ncrc_kr_1130": {
-   "skipped": true,
-   "status": "skipped",
-   "checked_at": "2026-11-24T15:24:05+09:00",
-   "label": "@ncrc_kr · 국가아동권리보장원미디어 속 아동권리 최애 콘텐츠 · 빅맥세트 30명"
-  },
-  "seongnam_arts_1130": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-25T00:06:08+09:00",
-   "label": "성남문화재단만족도 설문 · 커피 기프티콘 200명"
-  },
-  "official_keit_1130": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-25T00:07:57+09:00",
-   "label": "@official_keit · 한국산업기술기획평가원코리아 테크 페스티벌 응원 · 치킨 30명 · 친구 태그"
-  },
-  "reb_kr_pr_1130": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-25T00:10:58+09:00",
-   "label": "@reb_kr_pr · 한국부동산원카톡채널 구독 인증 · 투썸 스초생+아아 30명 · 친구 태그"
-  },
-  "official_nrf_1129": {
-   "skipped": true,
-   "status": "skipped",
-   "checked_at": "2026-11-25T00:15:06+09:00",
-   "label": "@official_nrf · 한국연구재단창립 50주년 엠블럼 소문내기 · 네이버페이 5천 60명"
-  },
-  "nhis_korea_1204": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-25T00:17:33+09:00",
-   "label": "@nhis_korea · 국민건강보험공단RE:BOOM 친구 태그 · 편의점 상품권 1만 100명"
-  },
-  "gangdongpr_1130": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-25T00:19:17+09:00",
-   "label": "@gangdongpr · 강동구팔로우&리그램·친구 태그 · 올리브영 1만 100명"
-  },
-  "gwangju_dosi_1125": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-25T21:33:28+09:00",
-   "label": "광주도시공사임대주택·체육시설 설문 · 네이버페이 1만 10명+메가 5천 60명"
-  },
-  "cheonancity_1126": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-25T21:33:54+09:00",
-   "label": "@cheonancity · 천안시시민 의견 수렴 ‘지금은 아이디어 회의 중’ · 네이버페이 5만 원 50명 + 호두과자 키링 50명"
-  },
-  "gjf__official_1129": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-25T21:48:02+09:00",
-   "label": "@gjf__official · 경기도일자리재단2026 만족도 조사 · 네이버페이 3만 원 5명 + 2만 원 20명"
-  },
-  "gnsmvisit_1130": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-25T21:52:44+09:00",
-   "label": "@gnsmvisit · 국립광주과학관SNS 만족도 조사 · BBQ 치킨 3만 원 10명 + 배민 1만 원 50명"
-  },
-  "whrik_1130": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-25T22:07:24+09:00",
-   "label": "@whrik · 한국여성인권진흥원디지털 성범죄 예방 안내서 만족도 · 카페 5천 원 200명"
-  },
-  "chukpyeong_1204": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-25T22:09:58+09:00",
-   "label": "@chukpyeong_official · 축산물품질평가원KAPE 콘텐츠 퀴즈 · 한우 15만 원 1명 + 한돈 5만 원 3명 + 구운란 30구 "
-  },
-  "kaiapr.pr_1210": {
-   "skipped": true,
-   "status": "skipped",
-   "checked_at": "2026-11-25T22:10:09+09:00",
-   "label": "@kaiapr.pr · 국토교통과학기술진흥원R&D 댓글 · 투썸 스초생 20명 + 공차 30명"
-  },
-  "gangseo_1208": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-25T22:12:56+09:00",
-   "label": "강서구SNS 만족도 조사 · 커피 5천 170명 · 올리브영 2만원권"
-  },
-  "gyeonggi__official_1204": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-25T22:21:04+09:00",
-   "label": "@gyeonggi__official · 경기도경기도뉴스포털 만족도조사 · 네이버페이 5천 400명"
-  },
-  "cheonancity_kakao_1130": {
-   "skipped": true,
-   "status": "skipped",
-   "checked_at": "2026-11-25T22:21:29+09:00",
-   "label": "@cheonancity · 천안사랑 소식지 '천사통'카카오톡 채널 구독자 이벤트 · 신세계 상품권 10만 원 각 2명 + 롯데시네마 2매 각 5"
-  },
-  "okcheon_1201": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-25T22:22:50+09:00",
-   "label": "옥천군관광브랜드 개발 의견 수렴 · 아메리카노 200명"
-  },
-  "hp_festival_1130": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-25T22:25:25+09:00",
-   "label": "@hp_festival · 함평축제관광재단겨울빛축제 퀴즈 · 메가커피 카페모카 50명"
-  },
-  "hanam_munhwa_1203": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-25T22:30:03+09:00",
-   "label": "하남문화재단설문 · 메가커피 아메리카노 150명"
-  },
-  "fomo_foundation_1127": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-26T17:34:44+09:00",
-   "label": "@fomo_foundation · 일제강제동원피해자지원재단‘아시나요?’ 영상 감상평 · 이디야 아메리카노 70명"
-  },
-  "1973kriso_1206": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-26T17:38:07+09:00",
-   "label": "@1973kriso · 선박해양플랜트연구소친환경연료추진연구센터 개소 축하 · 배민 5천 원 30명"
-  },
-  "kiat_or_kr_1202": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-26T17:42:00+09:00",
-   "label": "@kiat.or.kr · 한국산업기술진흥원2026 SNS 만족도 조사 · 네이버페이 포인트 5천 원 100명"
-  },
-  "visitbusan_kr_1201": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-26T18:03:18+09:00",
-   "label": "@visitbusan.kr · 부산관광공사비짓부산 AI 여행추천 코스 + 설문 · 온누리상품권 1만 원 30명"
-  },
-  "dongdaemun_official_1203": {
-   "skipped": true,
-   "status": "skipped",
-   "checked_at": "2026-11-26T20:54:10+09:00",
-   "label": "@dongdaemun_official · 동대문구청소식지 12월호 N행시·퀴즈·색칠하기 · 모바일상품권 1만 원(추첨)"
-  },
-  "incheon_gov_data_1209": {
-   "skipped": true,
-   "status": "skipped",
-   "checked_at": "2026-11-26T20:54:17+09:00",
-   "label": "@incheon_gov · 인천광역시인천데이터포털 만족도 조사 · 커피쿠폰 50명"
-  },
-  "sokchocity_1213": {
-   "skipped": true,
-   "status": "skipped",
-   "checked_at": "2026-11-26T20:54:22+09:00",
-   "label": "@sokchocity · 속초시짜니와 래요 3주년 · 편의점 모바일교환권 2만 원 상당 100명"
-  },
-  "agriculturalmuseum_official_1127": {
-   "skipped": true,
-   "status": "skipped",
-   "checked_at": "2026-11-28T16:07:48+09:00",
-   "label": "국립농업박물관한지루트 기대평 댓글 · 아메리카노 50명"
-  },
-  "k_cohesion_1127": {
-   "skipped": true,
-   "status": "skipped",
-   "checked_at": "2026-11-28T16:07:53+09:00",
-   "label": "@k_cohesion 국민통합위원회가을 밸런스게임 댓글 · 편의점 모바일 5천 30명"
-  },
-  "keco_puru_1201": {
-   "skipped": true,
-   "status": "skipped",
-   "checked_at": "2026-11-28T16:08:21+09:00",
-   "label": "@keco_puru 한국환경공단수능 끝 하고 싶은 일 댓글+친구 태그 · 커피 5명"
-  },
-  "fomo_foundation_1127b": {
-   "skipped": true,
-   "status": "skipped",
-   "checked_at": "2026-11-28T16:10:09+09:00",
-   "label": "@fomo_foundation · 일제강제동원피해자지원재단SNS 친구가 되어주세요(팔로우 인증) · 이디야 아메리카노 30명"
-  },
-  "kimje_1127": {
-   "skipped": true,
-   "status": "skipped",
-   "checked_at": "2026-11-28T16:14:48+09:00",
-   "label": "김제시스마트도시계획 수립 시민 설문 · 커피 기프티콘 100명"
-  },
-  "ok_hira_1201": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-28T16:21:07+09:00",
-   "label": "@ok_hira · 건강보험심사평가원2026 SNS 만족도 조사 · 네이버페이 5천 원 100명"
-  },
-  "inno_aca_1129": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T19:45:55+09:00",
-   "label": "@inno.aca 코디세이SNS 만족도 조사 · 네이버페이 5천 원 30명"
-  },
-  "jejudata_1129": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T19:56:00+09:00",
-   "label": "11월 제주 관광 데이터 한 판! · 네이버페이 1만 원 50명 (퀴즈 14145/85020 · 11/29 19:56 제출)",
-   "post": "https://form.naver.com/response/Acqa09N0K21"
-  },
-  "hwaseong_1129": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T19:56:00+09:00",
-   "label": "특별한 화성소식 만족도 조사 · 치킨 2만/커피 1만 (12문항 · 11/29 19:56 제출)",
-   "post": "https://form.naver.com/response/3JIithovX6C"
-  },
-  "bojo_1130": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T20:22:10+09:00",
-   "label": "보조금통합포털 만족도 설문조사모바일 기프티콘 1만 원 50명"
-  },
-  "icouncil_1130": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T20:23:05+09:00",
-   "label": "인천의정소식 165호 · 의회 속 숨은 공간 찾기소정의 상품 6명 · 퀴즈"
-  },
-  "daejeonai_1130": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T20:23:20+09:00",
-   "label": "대전아이 플랫폼 이용자 만족도 조사치킨·햄버거·커피 세트 100명"
-  },
-  "kict_1130": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T20:23:40+09:00",
-   "label": "한국건설기술연구원 대표 홈페이지 만족도투썸 아메리카노 R 100명"
-  },
-  "hackr_official_1130": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T20:23:53+09:00",
-   "label": "한복진흥센터2026 SNS 만족도 조사 · 올리브영 모바일 상품권 2만 원권 25명"
-  },
-  "mogef_youth_quiz_1130": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T20:30:00+09:00",
-   "label": "성평등가족부 · 청소년 알바 퀴즈수능 끝! 알바 시작! · 커피·제과 상품권 1만 10명 + 제과 5천 80명"
-  },
-  "jejudata_big_1130": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T20:28:00+09:00",
-   "label": "제주관광빅데이터플랫폼 2차 만족도 · 네이버페이 1만 원 100명 (32문항 · 11/29 20:28 제출)",
-   "post": "https://form.naver.com/response/EzI16zSwnki"
-  },
-  "gjsiseol_org_1201": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T20:31:00+09:00",
-   "label": "광진구시설관리공단 기관 인지도 조사 · 신세계상품권 1만 원 50명 (31문항 · 11/29 20:31 제출)",
-   "post": "https://form.naver.com/response/HXBt8IefE0U"
-  },
-  "kocca_data_1201": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T20:32:00+09:00",
-   "label": "한국콘텐츠진흥원 공공데이터 수요조사 · 배민 1만 원 200명 (발표 12/3 · 11/29 20:32 제출)",
-   "post": "https://form.naver.com/response/9P7CNgQ1QWl"
-  },
-  "aieth_quiz_1204": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T20:33:00+09:00",
-   "label": "2026 인공지능 윤리 소통채널 퀴즈 · 올리브영·네이버페이 1만 원 각 100명 (발표 12/8 · 11/29 20:33 제출)",
-   "post": "https://form.naver.com/response/4w7LmADqqX3"
-  },
-  "kmrb_1204": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T20:36:00+09:00",
-   "label": "영상물등급위원회 누리집 만족도 · 영화관람권 추첨 (26문항 · 11/29 20:36 제출)",
-   "post": "https://form.naver.com/response/8qkHhwrrub0"
-  },
-  "gjsiseol_media_1204": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T20:38:00+09:00",
-   "label": "광진구시설관리공단 뉴미디어 만족도 · 스타벅스 커피 50명 (21문항 · 11/29 20:38 제출)",
-   "post": "https://form.naver.com/response/LdacHg2nAVq"
-  },
-  "unikorea_nk_1204": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T20:39:00+09:00",
-   "label": "통일부 북한정보포털 설문조사 · 모바일 상품권 300명 (16문항 · 11/29 20:39 제출)",
-   "post": "https://nkinfo.unikorea.go.kr/nkp/main/portalMain.do"
-  },
-  "nps_earphone_1207": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T20:30:00+09:00",
-   "label": "국민연금공단 홈페이지 만족도 조사 · 블루투스 무선 이어폰 100명 (은비 님 직접 제출 · 발표 12/9)",
-   "post": "https://www.nps.or.kr/comm/pop/getOHAH0096P1.do"
-  },
-  "ktxgongju_1130": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T20:53:39+09:00",
-   "label": "@ktxgongju · KTX 공주역 빈칸 채우기 · 네이버페이 1만 원 10명 (은비 님 직접 제출 · 발표 12/11)"
-  },
-  "dongteuneun_gangwon_1129": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T20:53:42+09:00",
-   "label": "@rising_gangwon · 동트는 강원 11월 퀴즈 · BBQ 3·아메 59·달력 200명 (은비 님 직접 제출 · 발표 12/4)"
-  },
-  "dpfc_or_kr_1130": {
-   "skipped": true,
-   "status": "skipped",
-   "checked_at": "2026-11-29T20:54:13+09:00",
-   "label": "@dpfc.or.kr · 대구공공시설관리공단11월 네 번째 수상 기념 · 컴포즈커피 아메리카노 15명"
-  },
-  "ilovewood_korea_1130": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T20:58:46+09:00",
-   "label": "@ilovewood_korea · 산림청 I LOVE WOOD 대국민 설문조사 · GS25 5천 원 100명 (24문항 · 11/29 20:53 제출 완료)",
-   "post": "https://docs.google.com/forms/d/e/1FAIpQLSfnA50_Nh-aSNdCfmfQ_J2md7cVMFyYAxxNvfCrZLANJHIVZQ/viewform"
-  },
-  "kisa118_1130": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T20:58:46+09:00",
-   "label": "@kisa118_ · 한국인터넷진흥원 개인정보 보호 유형 테스트 · 커피 교환권 1,000명 (결과 '개인정보 FM' · 11/29 20:58 제출 완료)",
-   "post": "https://smore.im/quiz/BGAAfLnyPx"
-  },
-  "impfood_quiz_1130": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T20:58:46+09:00",
-   "label": "식품의약품안전처 수입식품정보마루 퀴즈 · 케이크 기프티콘 50명 (3문항 · 11/29 20:54 제출 완료)",
-   "post": "https://docs.google.com/forms/d/e/1FAIpQLSdHe3YDU9uvgH-8-Izpl3Hy4xVuVjRZUuEuCqVkZUQHQMIQFg/viewform"
-  },
-  "kordi_senior_1129": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-11-29T20:58:46+09:00",
-   "label": "한국노인인력개발원 2026 SNS 만족도 조사 · 아메리카노 200명 (이미 참여 완료 · 중복 참여 차단)"
-  },
-  "milkcommittee_1129": {
-   "skipped": true,
-   "status": "skipped",
-   "checked_at": "2026-11-29T20:58:46+09:00",
-   "label": "우유자조금 K-MILK 인증마크 퀴즈 · 네이버페이 2만 10명 등 (밀키하우스 회원가입 필수 → 패스)"
-  },
-  "gov_korea_1213": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-01T19:13:17+09:00",
-   "label": "@gov_korea · 2026 정부 디지털 소통 활동 온라인 평가 · 온누리상품권 3만 50명+커피 450명 · 12/13 마감"
-  },
-  "korean_templefood_1203": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-01T20:03:28+09:00",
-   "label": "@korean_templefood · 템플스테이·사찰음식 SNS 만족도 조사 · 네이버페이 1만 50명"
-  },
-  "cyberedu_1206": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-01T20:03:28+09:00",
-   "label": "사이버진로교육센터 · 이모지 퀴즈 · 컴포즈 아메 600명"
-  },
-  "chukpyeong_survey_1210": {
-   "done": true,
-   "checked_at": "2026-12-01T23:19:00+09:00",
-   "label": "@chukpyeong_official · 축산물품질평가원 홍보 만족도 조사 · 투썸 5천원 40명"
-  },
-  "seouldanurim_1206": {
-   "done": true,
-   "checked_at": "2026-12-01T23:19:00+09:00",
-   "label": "@seouldanurim · 서울다누림관광 산타 다님이를 찾아라 · 115명"
-  },
-  "chilgok_awards_1206": {
-   "done": true,
-   "checked_at": "2026-12-01T23:19:00+09:00",
-   "label": "@lucky7_chilgok · 칠곡군 2026 칠곡여행 SNS 어워즈 · 114명"
-  },
-  "independencehall_1206": {
-   "done": false,
-   "status": "pending",
-   "checked_at": "2026-12-03T10:35:00+09:00",
-   "label": "@koreai815 독립기념관 SNS 만족도 조사 · 커피 쿠폰 100명 · 네이버폼(팔로우 인증샷 필요) · 12/6 마감"
-  },
-  "mofe_wageguard_1207": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-03T23:52:58+09:00",
-   "label": "@mofekorea · 재정경제부 월급방위대 TF 대국민 의견수렴 · 커피 쿠폰 30명"
-  },
-  "fowi_healing_1224": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-04T00:02:53+09:00",
-   "label": "@healing_fowi · 국립산림치유원 겨울 숲 크리스마스 댓글 이벤트 · 커피&케이크 세트 10명"
-  },
-  "ulsancity_1206": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-04T00:03:41+09:00",
-   "label": "@ulsancity · 울산광역시 간절곶 소망우체통 2027 새해 소원 · 피자헛·BBQ 20명"
-  },
-  "mfds_korea_1203": {
-   "skipped": true,
-   "status": "skipped",
-   "checked_at": "2026-12-04T00:00:00+09:00",
-   "label": "식품의약품안전처 · 영양표시 퀴즈 · 메가커피 5천 원 60명"
-  },
-  "daegucity_official_1203": {
-   "skipped": true,
-   "status": "skipped",
-   "checked_at": "2026-12-04T00:01:00+09:00",
-   "label": "@daegucity_official · 대구광역시SNS 만족도 조사 · 메가커피 아메리카노 100명"
-  },
-  "hf_365_1208": {
-   "skipped": true,
-   "status": "skipped",
-   "checked_at": "2026-12-04T00:02:00+09:00",
-   "label": "한국주택금융공사HF 365 금융사기 예방수칙 댓글 · 투썸 아메리카노 100명"
-  },
-  "kspo_valuequest_1208": {
-   "skipped": true,
-   "status": "skipped",
-   "checked_at": "2026-12-04T00:03:00+09:00",
-   "label": "국민체육진흥공단 KSPO나와 닮은 핵심가치 찾기 · 모바일 커피 5천 200명"
-  },
-  "anseong_city_1214": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-04T00:04:00+09:00",
-   "label": "안성시청(안녕안성)2026 안성시 SNS 만족도 조사 · 네이버페이 2만 5·1만 5·메가커피 100명"
-  },
-  "bucheon_official_1204": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-04T00:35:00+09:00",
-   "label": "@bucheon_official 부천시 · 2026 부천 10대 뉴스 투표 · 컴포즈 자몽허니블랙티 50명 (12/4 00:35 네이버폼 제출 완료)",
-   "post": "https://form.naver.com/response/HjXHxmEm395"
-  },
-  "kpipa_1206": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-04T00:36:00+09:00",
-   "label": "한국출판문화산업진흥원 2026 출판N 만족도조사 · 투썸 커피 쿠폰 30명 (16문항 · 12/4 00:36 제출)",
-   "post": "https://form.naver.com/response/A8BaJ0ZZlk4"
-  },
-  "busanfilm_1206": {
-   "done": true,
-   "checked_at": "2026-12-04T00:55:05+09:00",
-   "label": "@busan_film_commission · 부산영상위원회 SNS 만족도 조사 · CGV 2인 5명·배민 1만 8명·투썸 10명"
-  },
-  "kicece_1211": {
-   "done": true,
-   "checked_at": "2026-12-04T00:55:05+09:00",
-   "label": "@kicece.or.kr · 한국영유아보육·교육진흥원 보육통계 카드뉴스 · GS25 7천"
-  },
-  "incheon_waterworks_1213": {
-   "done": true,
-   "checked_at": "2026-12-04T01:05:29+09:00",
-   "label": "인천상수도사업본부 · 인천하늘수 SNS 만족도 조사 · 네이버페이 5천 30명"
-  },
-  "arko_sns_1214": {
-   "done": true,
-   "checked_at": "2026-12-04T01:05:29+09:00",
-   "label": "한국문화예술위원회 · SNS 채널 만족도 설문 · 투썸 선착순 150·올영 1만 26"
-  },
-  "suncheon_library_1215": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-04T10:34:30+09:00",
-   "label": "순천시립도서관 이용자 만족도 · 다이소 5천 200명 · 12/15"
-  },
-  "junggu_sunsin_1220": {
-   "done": true,
-   "checked_at": "2026-12-04T11:21:17+09:00",
-   "label": "@junggu4u · 중구 충무로프렌즈 「순신의 동작에 한마디」 · 투썸 아메리카노 500명"
-  },
-  "junggu_samhaengsi_1220": {
-   "done": true,
-   "checked_at": "2026-12-04T11:21:17+09:00",
-   "label": "@junggu4u · 중구 「이순신·고복희 삼행시 짓기」 · 투썸 아메리카노 500명"
-  },
-  "gyeyang_tour_1216": {
-   "done": true,
-   "checked_at": "2026-12-04T11:21:17+09:00",
-   "label": "인천 계양구 관광 활성화 설문 · 네이버페이 1만 100명+투썸 200명"
-  },
-  "mois_homepage_1206": {
-   "done": true,
-   "checked_at": "2026-12-04T11:21:17+09:00",
-   "label": "행정안전부 대표 홈페이지 이용자 만족도 · 커피 1만원권 200명"
-  },
-  "junggu_gwangjang_1220": {
-   "done": true,
-   "checked_at": "2026-12-04T11:21:17+09:00",
-   "label": "@junggu4u · 2026 중구 소식지 「중구광장」 구민 만족도 · 이디야 100명"
-  },
-  "koreadca_1213": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-05T00:01:53+09:00",
-   "label": "@koreadca · 질병관리청 SNS 만족도네이버페이 1만원 · 50명 · 마감 12/13"
-  },
-  "korea_fire_119_1213": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-05T00:08:22+09:00",
-   "label": "@korea_fire_119 · 소방청 SNS 만족도 조사올리브영 5천 26·GS25 3천 64·메가커피 500 · 마감 12/13"
-  },
-  "sciencefriends_1213": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-05T00:18:13+09:00",
-   "label": "@sciencefriends_original · 사이언스올 이용 만족도네이버페이 2만 10·5천 200 · 마감 12/13"
-  },
-  "daejeonacf_1208": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-05T00:20:49+09:00",
-   "label": "@daejeonacf · 대전문화재단아임일리터 아메리카노 · 150명 · 마감 12/8 24:00"
-  },
-  "incheon_port_authority_1211": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-05T00:26:45+09:00",
-   "label": "@incheon_port_authority · 인천항만공사소통수준검사 설문 · 커피 기프티콘 400명"
-  },
-  "gbsinbo_official_1204": {
-   "skipped": true,
-   "status": "skipped",
-   "checked_at": "2026-12-05T00:27:06+09:00",
-   "label": "@gbsinbo_official · 경북신용보증재단브이로그 영상 퀴즈 · 네이버페이 1만 원 100명"
-  },
-  "primeministerkr_1213": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-05T13:04:35+09:00",
-   "label": "@primeministerkr · 국무조정실 소통채널 만족도 조사",
-   "note": "2026 소통채널 만족도 조사 10페이지 제출 완료(네이버폼 AOMyFsxvyFC) · 발표 12/15"
-  },
-  "busanstartup_1207": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-05T13:25:00+09:00",
-   "label": "@busanstartup · 비스타트업 2026 SNS 채널 만족도 조사CJ기프트카드 1만 원 25명"
-  },
-  "moel_tomorrow_1208": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-05T13:25:00+09:00",
-   "label": "@moel.tomorrow · 고용노동부나만의 큰다(KNDA) 코드 테스트 인증 · 투썸 1만 원 100명"
-  },
-  "gbdc_hauri_1213": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-05T13:25:00+09:00",
-   "label": "경상북도개발공사2027 보고 싶은 콘텐츠 댓글 · 네페 3만 40·GS25 1만 100·에어팟5 1"
-  },
-  "creatorstudio_busan_1223": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-05T13:25:00+09:00",
-   "label": "@creatorstudio_sangsangplus · 크리에이터 스튜디오 상상플러스 부산12월 크리스마스 이벤트 · KFC 징거박스 5명"
-  },
-  "ktv_event_1207": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-05T15:10:00+09:00",
-   "label": "KTV 국민방송 연말 온라인 이벤트 · BBQ 황금올리브치킨순살 100명"
-  },
-  "foodpolis_name_1206": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-05T21:00:00+09:00",
-   "label": "한국식품산업클러스터진흥원(식품진흥원) 영문 명칭 대국민 공모 · 참여상 커피 5천 원 100명+우수 10건 5만 원 · 12/5 제출(제안 KOFGA)"
-  },
-  "nsic_portal_1206": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-05T21:00:00+09:00",
-   "label": "원자력안전정보공유포털 홍보·콘텐츠 접촉 경험 설문 · 올리브영 1만 원 100명 · 12/5 제출"
-  },
-  "readingin_1206": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-05T21:00:00+09:00",
-   "label": "독서IN 홈페이지 만족도 조사 · 메가커피 아메리카노 50명 · 12/5 제출"
-  },
-  "gbnadri_1207": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-05T21:00:00+09:00",
-   "label": "경북나드리 웰니스 관광지 투표 · 에어팟프로3 1명·올리브영 5만 4·신세계 1만 10·네페 1만 10 · 12/5 제출"
-  },
-  "ggtour_or_kr_1206": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-05T23:10:00+09:00",
-   "label": "경기관광공사 경기관광 플랫폼 이용 만족도 · 여기어때 5만 원 50명+컴포즈 500명 (12/5 제출)"
-  },
-  "gjmhc_1206": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-05T23:10:00+09:00",
-   "label": "광주광역정신건강복지센터 홈페이지 만족도 · 올리브영 5천 원 60명 (12/5 제출)"
-  },
-  "krrail_cheolgil_1206": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-05T23:10:00+09:00",
-   "label": "국가철도공단 2026 「철길로 미래로」 독자 만족도 · 10문항 (12/5 제출)"
-  },
-  "kha_metrix_1206": {
-   "skipped": true,
-   "status": "skipped",
-   "checked_at": "2026-12-05T23:10:00+09:00",
-   "label": "국가유산진흥원 홈페이지 만족도 · 기프티콘 100명 (캡차로 중단 · 은비 님 제외 지시)"
-  },
-  "unesco_newsletter_1210": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-06T19:13:00+09:00",
-   "label": "유네스코한국위원회 뉴스레터 구독자 설문조사 · 배민 1만 원 50명 · 12/6 19:13 구글폼 제출(6페이지)"
-  },
-  "ddalkak_bucheon_pr_1206": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 부천시 · 2026 시정홍보 인지도 설문 · 메가MGC커피 메가 꿀 조합 세트 30명 · 마감 12/6 · 발표 2026.12.11(금)",
-   "prize": "메가MGC커피 메가 꿀 조합 세트 30명",
-   "announce": "2026.12.11(금)",
-   "url": "https://ddalkak.work/events/bucheon-pr-survey-2611",
-   "source": "ddalkak.work"
-  },
-  "ddalkak_gov_senior_1206": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 대한민국 정부 · 어르신 지원 정책 홍보 캠페인 설문 · 백화점 상품권 1만원권 10명 · 마감 12/6 · 발표 2026.12.11(금), 개별 안내",
-   "prize": "백화점 상품권 1만원권 10명",
-   "announce": "2026.12.11(금), 개별 안내",
-   "url": "https://ddalkak.work/events/gov-senior-policy-campaign-survey-2611",
-   "source": "ddalkak.work"
-  },
-  "ddalkak_namyangju_yearend_1206": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 남양주시 · 2026 연말 정산 키워드 이벤트 · 네이버페이 포인트 쿠폰 5,000원 40명 · 마감 12/6 · 발표 2026.12.9(수)",
-   "prize": "네이버페이 포인트 쿠폰 5,000원 40명",
-   "announce": "2026.12.9(수)",
-   "url": "https://ddalkak.work/events/namyangju-year-end-keyword-2611",
-   "source": "ddalkak.work"
-  },
-  "ddalkak_at_strategy_1208": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 한국농수산식품유통공사 · 2026 중장기경영전략 2차 설문 · 커피쿠폰 100명 · 마감 12/8 22:00 · 발표 공지에 없음",
-   "prize": "커피쿠폰 100명",
-   "announce": "공지에 없음",
-   "url": "https://ddalkak.work/events/at-midterm-strategy-survey-2611",
-   "source": "ddalkak.work"
-  },
-  "ddalkak_anyang_newsletter_1208": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 안양시 · 우리안양 소식지 설문(내가 안양을 좋아하는 이유) · 커피 기프티콘 100명 · 마감 12/8 · 발표 개별 문자",
-   "prize": "커피 기프티콘 100명",
-   "announce": "개별 문자",
-   "url": "https://ddalkak.work/events/anyang-newsletter-reason-2612",
-   "source": "ddalkak.work"
-  },
-  "ddalkak_kdca_health_1209": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 질병관리청 · 건강 궁금증 톡(Talk) 국민제안 · 모바일 커피 쿠폰 2만원권 50명 · 마감 12/9 18:00 · 발표 2026.12.16(수), 개별 안내, 질병관리청 블로그 게시",
-   "prize": "모바일 커피 쿠폰 2만원권 50명",
-   "announce": "2026.12.16(수), 개별 안내, 질병관리청 블로그 게시",
-   "url": "https://ddalkak.work/events/kdca-health-question-survey-2611",
-   "source": "ddalkak.work"
-  },
-  "ddalkak_ggac_sns_1209": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 경기아트센터 · SNS 채널 이용자 만족도 · 굽네 치킨 세트 2만원 상당 5명 · 마감 12/9 · 발표 2026.12.23(수), 경기아트센터 SNS 채널 게시",
-   "prize": "굽네 치킨 세트 2만원 상당 5명",
-   "announce": "2026.12.23(수), 경기아트센터 SNS 채널 게시",
-   "url": "https://ddalkak.work/events/ggac-sns-survey-2611",
-   "source": "ddalkak.work"
-  },
-  "ddalkak_jfac_pr_1210": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 종로문화재단 · 홍보채널 만족도 조사 · 모바일 쿠폰 100명 · 마감 12/10 23:30 · 발표 2026.12.15(화)",
-   "prize": "모바일 쿠폰 100명",
-   "announce": "2026.12.15(화)",
-   "url": "https://ddalkak.work/events/jfac-pr-channel-survey-2612",
-   "source": "ddalkak.work"
-  },
-  "ddalkak_workwear_public_1210": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 한국건설기술인협회 · 건설현장 워크웨어 대국민 설문 · 커피 기프티콘 당첨 인원 공지에 없음 · 마감 12/10 · 발표 공지에 없음",
-   "prize": "커피 기프티콘 당첨 인원 공지에 없음",
-   "announce": "공지에 없음",
-   "url": "https://ddalkak.work/events/kocea-workwear-public-survey-2612",
-   "source": "ddalkak.work"
-  },
-  "ddalkak_kofice_archive_1210": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 한국국제문화교류진흥원 · 한류 조사연구 아카이브 만족도 · 투썸플레이스 아메리카노 기프티콘 30명 · 마감 12/10 · 발표 개별 안내",
-   "prize": "투썸플레이스 아메리카노 기프티콘 30명",
-   "announce": "개별 안내",
-   "url": "https://ddalkak.work/events/kofice-archive-survey-2612",
-   "source": "ddalkak.work"
-  },
-  "ddalkak_tongyeong_seafood_1210": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 통영시 · 통영 명품 수산물 선정 설문 · 스타벅스 5,000원 교환권 100명 · 마감 12/10 · 발표 2026.12.23(수), 통영시 누리집 게시, 개별 문자",
-   "prize": "스타벅스 5,000원 교환권 100명",
-   "announce": "2026.12.23(수), 통영시 누리집 게시, 개별 문자",
-   "url": "https://ddalkak.work/events/tongyeong-seafood-survey-2612",
-   "source": "ddalkak.work"
-  },
-  "ddalkak_nier_homepage_1213": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 국립환경과학원 · 대표홈페이지 서비스 만족도 · 기프티콘 50명 · 마감 12/13 18:00 · 발표 국립환경과학원 대표홈페이지 공지 게시",
-   "prize": "기프티콘 50명",
-   "announce": "국립환경과학원 대표홈페이지 공지 게시",
-   "url": "https://ddalkak.work/events/nier-homepage-survey-2612",
-   "source": "ddalkak.work"
-  },
-  "ddalkak_anyang_top10_1213": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 안양시 · 시민이 뽑은 10대 뉴스 투표 · 메가커피 기프티콘 50명 · 마감 12/13 · 발표 공지에 없음",
-   "prize": "메가커피 기프티콘 50명",
-   "announce": "공지에 없음",
-   "url": "https://ddalkak.work/events/anyang-top10-news-vote-2612",
-   "source": "ddalkak.work"
-  },
-  "ddalkak_bpa_northport_1213": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 부산항만공사 · 북항 재개발사업 국민체감도 설문 · 커피 쿠폰 50명 · 마감 12/13 · 발표 공지에 없음",
-   "prize": "커피 쿠폰 50명",
-   "announce": "공지에 없음",
-   "url": "https://ddalkak.work/events/busan-north-port-survey-2611",
-   "source": "ddalkak.work"
-  },
-  "ddalkak_daeguopera_sns_1213": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 대구오페라하우스 · SNS 만족도 조사 · 배달의민족 상품권 1만원권 10명 · 마감 12/13 · 발표 2026.12.14(월)",
-   "prize": "배달의민족 상품권 1만원권 10명",
-   "announce": "2026.12.14(월)",
-   "url": "https://ddalkak.work/events/daegu-opera-sns-survey-2611",
-   "source": "ddalkak.work"
-  },
-  "ddalkak_modu_card_1213": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 대한민국 정부 · 모두의 카드 영상 캠페인 설문 · 백화점 상품권 3만원권 5명 · 마감 12/13 · 발표 2026.12.18(금), 개별 안내",
-   "prize": "백화점 상품권 3만원권 5명",
-   "announce": "2026.12.18(금), 개별 안내",
-   "url": "https://ddalkak.work/events/gov-modu-card-video-survey-2612",
-   "source": "ddalkak.work"
-  },
-  "ddalkak_gwangsan_sns_1213": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 전남광주 광산구 · SNS 채널 만족도 조사 · 배달앱 모바일쿠폰 1만원 100명 · 마감 12/13 · 발표 2026.12.15(화), 광산구 블로그, 카카오톡채널 게시, 개별 문자",
-   "prize": "배달앱 모바일쿠폰 1만원 100명",
-   "announce": "2026.12.15(화), 광산구 블로그, 카카오톡채널 게시, 개별 문자",
-   "url": "https://ddalkak.work/events/gwangsan-sns-survey-2612",
-   "source": "ddalkak.work"
-  },
-  "ddalkak_nlk_quiz_1214": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 국립중앙도서관 · 오늘의 도서관 12월호 읽으면 보이는 퀴즈 · 커피 기프티콘 1만원 상당 2명 · 마감 12/14 · 발표 소식지 다음 호 게재, 개별 연락",
-   "prize": "커피 기프티콘 1만원 상당 2명",
-   "announce": "소식지 다음 호 게재, 개별 연락",
-   "url": "https://ddalkak.work/events/nlk-today-library-quiz-2612",
-   "source": "ddalkak.work"
-  },
-  "ddalkak_mois_goodprice_1216": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 행정안전부 · 착한가격업소·홈페이지 이용자 만족도 · 모바일 아이스크림 상품권 1만원 3명 · 마감 12/16 · 발표 착한가격업소 누리집 공지사항 게시",
-   "prize": "모바일 아이스크림 상품권 1만원 3명",
-   "announce": "착한가격업소 누리집 공지사항 게시",
-   "url": "https://ddalkak.work/events/mois-goodprice-survey-2611",
-   "source": "ddalkak.work"
-  },
-  "ddalkak_seocho_stats_1218": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 서초여성가족플라자 잠원센터 · 12월호 서초구 통계 퀴즈 · 커피 기프티콘 당첨 인원 공지에 없음 · 마감 12/18 · 발표 2026.12.21(월), 개별 문자",
-   "prize": "커피 기프티콘 당첨 인원 공지에 없음",
-   "announce": "2026.12.21(월), 개별 문자",
-   "url": "https://ddalkak.work/events/seocho-stat-ox-quiz-2612",
-   "source": "ddalkak.work"
-  },
-  "ddalkak_daedeok_crossword_1220": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 대덕구 · 대덕라이프 12월호 십자말풀이 · 기프티콘 품목 공지에 없음 당첨 인원 공지에 없음 · 마감 12/20 23:30 · 발표 개별 문자",
-   "prize": "기프티콘 품목 공지에 없음 당첨 인원 공지에 없음",
-   "announce": "개별 문자",
-   "url": "https://ddalkak.work/events/daedeok-life-crossword-2612",
-   "source": "ddalkak.work"
-  },
-  "ddalkak_seoulmetro_care_1220": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T00:16:41+09:00",
-   "label": "[딸깍] 서울교통공사 · 교통약자 배려문화·임산부 배려석 설문 · 올리브영 모바일 상품권 5,000원권 50명 · 마감 12/20 · 발표 2026.12.30(수), 서울교통공사 누리집 공지사항 게시",
-   "prize": "올리브영 모바일 상품권 5,000원권 50명",
-   "announce": "2026.12.30(수), 서울교통공사 누리집 공지사항 게시",
-   "url": "https://ddalkak.work/events/seoulmetro-priority-seat-survey-2612",
-   "source": "ddalkak.work"
-  },
-  "pocheon_news_1210": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T14:55:00+09:00",
-   "label": "포천시 2026 10대 뉴스 선정·시민 의견 조사 · CU 1만 원 100명+키링 20명 (12/7 제출)"
-  },
-  "mogef_home_1220": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T14:55:00+09:00",
-   "label": "성평등가족부 대표 누리집 이용 만족도 조사 · 커피·제과 1만 원 300명 (12/7 제출)"
-  },
-  "gwangmyeong_news_1210": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T20:50:00+09:00",
-   "label": "2026 광명시 10대 뉴스 선정 설문 · 커피 기프티콘 500명 · 12/10 마감 (12/7 네이버폼 제출 완료)"
-  },
-  "kyobo_ox_1210": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T20:50:00+09:00",
-   "label": "교보교육재단 소년보호교육 OX 퀴즈 · 커피 1만 원 300명 · 12/10 마감 (12/7 7문항 정답 제출 완료)"
-  },
-  "busan_env_sns_1210": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T20:50:00+09:00",
-   "label": "2026 부산환경공단 SNS 만족도 조사 · 배민 1만 원 40명 · 12/10 마감 · 발표 12/11 (12/7 구글폼 제출 완료)"
-  },
-  "ssalyeok_exam_1214": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T20:50:00+09:00",
-   "label": "2026 쌀력고사 듣기평가 (한국쌀산업연합회) · 네이버페이 5천 원 1,000명 · 12/14 마감 · 발표 12/17 (12/7 4문항 응시 제출)"
-  },
-  "bookstore_on_1220": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T20:50:00+09:00",
-   "label": "서점ON 2026 서비스 이용자 만족도 · 다이소 5천 원 100명 · 12/20 마감 (12/7 구글폼 7페이지 제출 완료)"
-  },
-  "kmrb_sns_1213": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T23:20:00+09:00",
-   "label": "영상물등록위원회 SNS 이용자 만족도 조사 · 컬쳐랜드 2만 30명 + 투썸 스초생 5명 · 12/7 23:20 구글폼 제출"
-  },
-  "incheon_culture_1215": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T20:19:18+09:00",
-   "label": "인천문화재단온라인 홍보채널 만족도 · GS25 1만 100명 · 12/7 20:02 설문 제출 + @ifacpr 팔로우·❤️"
-  },
-  "gwangju_lifelong_1208": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T20:19:18+09:00",
-   "label": "광주인재평생교육진흥원ACE 예비설문 · 네페 5천 120명 · 12/7 20:14 109문항 제출"
-  },
-  "arte_kaces_1213": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-08T00:52:35+09:00",
-   "label": "한국문화예술교육진흥원SNS 만족도(빔프로젝터) · 12/8 00:52 7페이지 전 문항 제출 완료(답변 제출 확인)"
-  },
-  "nhrc_quiz_1210": {
-   "pending": true,
-   "status": "blocked",
-   "checked_at": "2026-12-07T20:19:18+09:00",
-   "label": "국가인권위원회이주인권 초성퀴즈(보조배터리) · 상세 주소 필수로 은비 님 입력 대기"
-  },
-  "ermon_s20_1213": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-07T20:19:18+09:00",
-   "label": "에르먼(ERMON)S20 컬러명 퀴즈 · @min2lwkd 팔로우·❤️·정답 프로스트 민트 댓글·내 댓글❤️ (12/13 마감)"
-  },
-  "gangwon_culture_1208": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-08T13:17:11+09:00",
-   "label": "강원문화재단 · 2026 고객만족도 조사(외부) · 커피 쿠폰 100명"
-  },
-  "asia_gwangju_sns_1221": {
-   "done": true,
-   "checked_at": "2026-12-08T13:15:00+09:00",
-   "label": "아시아문화중심도시 광주 · SNS 콘텐츠 만족도 조사 · 네이버페이 1만 원 20명"
-  },
-  "no_alcohol_1213": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-09T01:36:00+09:00",
-   "label": "무음모드ON(보건복지부·한국건강증진개발원) · SNS 채널 만족도 조사 · 편의점 상품권 5천 원 60명 · 설문 5문항 은비 님 직접 제출 + '참여 완료' 댓글·❤️ 완료"
-  },
-  "nowon_saehae_1216": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-09T14:54:00+09:00",
-   "label": "노원구 2027 새해 소망 댓글 이벤트 · 커피 교환권 5천원 250명 · 12/16 마감 · 12/18 17:00 노원NOW 유튜브 발표 (12/9 14:54 구글폼 제출 완료)"
-  },
-  "drought_survey_1209": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-09T15:06:19+09:00",
-   "label": "국가가뭄정보분석센터 · 국가가뭄정보포털 서비스 만족도 조사 · 갤럭시 버즈4 프로1·에어팟5 2·스벅 1만 100명 · 12/9 은비 님 직접 제출 완료"
-  },
-  "seocho_news_1210": {
-   "done": true,
-   "status": "done",
-   "checked_at": "2026-12-09T15:07:45+09:00",
-   "label": "서초구 · 2026 서초 10대 뉴스 투표 · 커피 기프티콘 300명 · 마감 12/10 · 발표 12/18 홈페이지 게시·개별 통보 · 12/9 은비 님 직접 제출 완료",
-   "prize": "커피 기프티콘 300명",
-   "announce": "2026.12.18, 서초구 홈페이지 게시·개별 통보",
-   "url": "https://www.seocho.go.kr/site/seocho/ex/poll/PollUserFForm.do?plIdx=PL00000248&searchType=V",
-   "source": "seocho.go.kr"
+  "checked": {
+    "muju_county_1127": {
+      "done": true,
+      "checked_at": "2026-11-24T14:27:06+09:00",
+      "label": "@muju_county · 무주군친구 태그 인증 · 커피 기프티콘 1만 10명"
+    },
+    "gamtanroad_1126": {
+      "done": true,
+      "checked_at": "2026-11-24T14:27:15+09:00",
+      "label": "@gamtanroad · 감탄로드유형 테스트 · 유형별 2만 상품권 총 40명"
+    },
+    "balance.go.kr_1209": {
+      "done": true,
+      "checked_at": "2026-11-24T14:27:23+09:00",
+      "label": "@balance.go.kr · 지방시대위원회엑스포 소문내기 · 네이버페이 5천 40명"
+    },
+    "yeongsan_river_1130": {
+      "done": true,
+      "checked_at": "2026-11-24T14:27:30+09:00",
+      "label": "@yeongsan_river · 영산강유역환경청최우수 콘텐츠 투표 · 네페 1만 30명"
+    },
+    "yeonjegu.kr_1209": {
+      "done": true,
+      "checked_at": "2026-11-24T14:27:54+09:00",
+      "label": "@yeonjegu.kr · 연제구홈페이지 의견 · 텐퍼센트 아메 2잔 150명"
+    },
+    "gcaf19_1201": {
+      "done": true,
+      "checked_at": "2026-11-24T14:39:32+09:00",
+      "label": "@gcaf19 · 경남문화예술진흥원2026 예술로 기억하다 · 아메 2잔 20명"
+    },
+    "incheon_waterworks_1130": {
+      "done": true,
+      "checked_at": "2026-11-24T14:41:35+09:00",
+      "label": "@incheon_waterworks · 인천상수도사업본부하리·수리 숨은 메시지 · 네페 5천 20명"
+    },
+    "ifez.korea_1127": {
+      "done": true,
+      "checked_at": "2026-11-24T14:43:22+09:00",
+      "label": "@ifez.korea · 인천경제자유구역청11월 IFEZ의 미래를 맞혀라 · 네페 5천 30명"
+    },
+    "incheon_gov_1126": {
+      "done": true,
+      "checked_at": "2026-11-24T14:46:37+09:00",
+      "label": "@incheon_gov · 인천광역시G20 정상에게 인천을 추천한다면 · 메가커피 100명"
+    },
+    "jngj_gwangju_1220": {
+      "done": true,
+      "checked_at": "2026-11-24T14:51:11+09:00",
+      "label": "@jngj_gwangju · 전남광주통합특별시반도체 메가클러스터 · 온누리 3만 100명"
+    },
+    "kdhc_on_1124": {
+      "done": true,
+      "checked_at": "2026-11-24T14:54:51+09:00",
+      "label": "@kdhc_on · 한국지역난방공사우리집 겨울나기 꿀팁 · 도미노피자 10명"
+    },
+    "nhamundi.official_1130": {
+      "done": true,
+      "checked_at": "2026-11-24T14:57:35+09:00",
+      "label": "@nhamundi.official · NH-Amundi자산운용NH올원더풀 1주년 축하 · 배민 5천 50명"
+    },
+    "gjbukgu_1206": {
+      "done": true,
+      "checked_at": "2026-11-24T15:03:40+09:00",
+      "label": "@gjbukgu · 광주 북구캐릭터 이름 맞히기 · 네이버페이 5천 100명"
+    },
+    "gwangmyeong_official_1124": {
+      "done": true,
+      "checked_at": "2026-11-24T15:06:23+09:00",
+      "label": "@gwangmyeong_official · 광명시광명소식 만족도 · 아메리카노 400명"
+    },
+    "travelhc_official_1124": {
+      "done": true,
+      "checked_at": "2026-11-24T15:07:48+09:00",
+      "label": "@travelhc_official · 합천군나의 합천 여행 스타일 · 투썸 아메 45명"
+    },
+    "kicece.or.kr_1124": {
+      "done": true,
+      "checked_at": "2026-11-24T15:15:56+09:00",
+      "label": "@kicece.or.kr · 영유아보육·교육진흥원하반기 SNS 만족도 · 투썸 아이스아메 100명"
+    },
+    "seoulnationalcemetery_1127": {
+      "skipped": true,
+      "status": "skipped",
+      "checked_at": "2026-11-24T16:56:09+09:00",
+      "label": "@seoulnationalcemetery · 국립서울현충원순국선열의 날 감사 댓글 · 커피 5천"
+    },
+    "ncrc_kr_1130": {
+      "skipped": true,
+      "status": "skipped",
+      "checked_at": "2026-11-24T15:24:05+09:00",
+      "label": "@ncrc_kr · 국가아동권리보장원미디어 속 아동권리 최애 콘텐츠 · 빅맥세트 30명"
+    },
+    "seongnam_arts_1130": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-25T00:06:08+09:00",
+      "label": "성남문화재단만족도 설문 · 커피 기프티콘 200명"
+    },
+    "official_keit_1130": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-25T00:07:57+09:00",
+      "label": "@official_keit · 한국산업기술기획평가원코리아 테크 페스티벌 응원 · 치킨 30명 · 친구 태그"
+    },
+    "reb_kr_pr_1130": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-25T00:10:58+09:00",
+      "label": "@reb_kr_pr · 한국부동산원카톡채널 구독 인증 · 투썸 스초생+아아 30명 · 친구 태그"
+    },
+    "official_nrf_1129": {
+      "skipped": true,
+      "status": "skipped",
+      "checked_at": "2026-11-25T00:15:06+09:00",
+      "label": "@official_nrf · 한국연구재단창립 50주년 엠블럼 소문내기 · 네이버페이 5천 60명"
+    },
+    "nhis_korea_1204": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-25T00:17:33+09:00",
+      "label": "@nhis_korea · 국민건강보험공단RE:BOOM 친구 태그 · 편의점 상품권 1만 100명"
+    },
+    "gangdongpr_1130": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-25T00:19:17+09:00",
+      "label": "@gangdongpr · 강동구팔로우&리그램·친구 태그 · 올리브영 1만 100명"
+    },
+    "gwangju_dosi_1125": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-25T21:33:28+09:00",
+      "label": "광주도시공사임대주택·체육시설 설문 · 네이버페이 1만 10명+메가 5천 60명"
+    },
+    "cheonancity_1126": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-25T21:33:54+09:00",
+      "label": "@cheonancity · 천안시시민 의견 수렴 ‘지금은 아이디어 회의 중’ · 네이버페이 5만 원 50명 + 호두과자 키링 50명"
+    },
+    "gjf__official_1129": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-25T21:48:02+09:00",
+      "label": "@gjf__official · 경기도일자리재단2026 만족도 조사 · 네이버페이 3만 원 5명 + 2만 원 20명"
+    },
+    "gnsmvisit_1130": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-25T21:52:44+09:00",
+      "label": "@gnsmvisit · 국립광주과학관SNS 만족도 조사 · BBQ 치킨 3만 원 10명 + 배민 1만 원 50명"
+    },
+    "whrik_1130": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-25T22:07:24+09:00",
+      "label": "@whrik · 한국여성인권진흥원디지털 성범죄 예방 안내서 만족도 · 카페 5천 원 200명"
+    },
+    "chukpyeong_1204": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-25T22:09:58+09:00",
+      "label": "@chukpyeong_official · 축산물품질평가원KAPE 콘텐츠 퀴즈 · 한우 15만 원 1명 + 한돈 5만 원 3명 + 구운란 30구 "
+    },
+    "kaiapr.pr_1210": {
+      "skipped": true,
+      "status": "skipped",
+      "checked_at": "2026-11-25T22:10:09+09:00",
+      "label": "@kaiapr.pr · 국토교통과학기술진흥원R&D 댓글 · 투썸 스초생 20명 + 공차 30명"
+    },
+    "gangseo_1208": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-25T22:12:56+09:00",
+      "label": "강서구SNS 만족도 조사 · 커피 5천 170명 · 올리브영 2만원권"
+    },
+    "gyeonggi__official_1204": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-25T22:21:04+09:00",
+      "label": "@gyeonggi__official · 경기도경기도뉴스포털 만족도조사 · 네이버페이 5천 400명"
+    },
+    "cheonancity_kakao_1130": {
+      "skipped": true,
+      "status": "skipped",
+      "checked_at": "2026-11-25T22:21:29+09:00",
+      "label": "@cheonancity · 천안사랑 소식지 '천사통'카카오톡 채널 구독자 이벤트 · 신세계 상품권 10만 원 각 2명 + 롯데시네마 2매 각 5"
+    },
+    "okcheon_1201": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-25T22:22:50+09:00",
+      "label": "옥천군관광브랜드 개발 의견 수렴 · 아메리카노 200명"
+    },
+    "hp_festival_1130": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-25T22:25:25+09:00",
+      "label": "@hp_festival · 함평축제관광재단겨울빛축제 퀴즈 · 메가커피 카페모카 50명"
+    },
+    "hanam_munhwa_1203": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-25T22:30:03+09:00",
+      "label": "하남문화재단설문 · 메가커피 아메리카노 150명"
+    },
+    "fomo_foundation_1127": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-26T17:34:44+09:00",
+      "label": "@fomo_foundation · 일제강제동원피해자지원재단‘아시나요?’ 영상 감상평 · 이디야 아메리카노 70명"
+    },
+    "1973kriso_1206": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-26T17:38:07+09:00",
+      "label": "@1973kriso · 선박해양플랜트연구소친환경연료추진연구센터 개소 축하 · 배민 5천 원 30명"
+    },
+    "kiat_or_kr_1202": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-26T17:42:00+09:00",
+      "label": "@kiat.or.kr · 한국산업기술진흥원2026 SNS 만족도 조사 · 네이버페이 포인트 5천 원 100명"
+    },
+    "visitbusan_kr_1201": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-26T18:03:18+09:00",
+      "label": "@visitbusan.kr · 부산관광공사비짓부산 AI 여행추천 코스 + 설문 · 온누리상품권 1만 원 30명"
+    },
+    "dongdaemun_official_1203": {
+      "skipped": true,
+      "status": "skipped",
+      "checked_at": "2026-11-26T20:54:10+09:00",
+      "label": "@dongdaemun_official · 동대문구청소식지 12월호 N행시·퀴즈·색칠하기 · 모바일상품권 1만 원(추첨)"
+    },
+    "incheon_gov_data_1209": {
+      "skipped": true,
+      "status": "skipped",
+      "checked_at": "2026-11-26T20:54:17+09:00",
+      "label": "@incheon_gov · 인천광역시인천데이터포털 만족도 조사 · 커피쿠폰 50명"
+    },
+    "sokchocity_1213": {
+      "skipped": true,
+      "status": "skipped",
+      "checked_at": "2026-11-26T20:54:22+09:00",
+      "label": "@sokchocity · 속초시짜니와 래요 3주년 · 편의점 모바일교환권 2만 원 상당 100명"
+    },
+    "agriculturalmuseum_official_1127": {
+      "skipped": true,
+      "status": "skipped",
+      "checked_at": "2026-11-28T16:07:48+09:00",
+      "label": "국립농업박물관한지루트 기대평 댓글 · 아메리카노 50명"
+    },
+    "k_cohesion_1127": {
+      "skipped": true,
+      "status": "skipped",
+      "checked_at": "2026-11-28T16:07:53+09:00",
+      "label": "@k_cohesion 국민통합위원회가을 밸런스게임 댓글 · 편의점 모바일 5천 30명"
+    },
+    "keco_puru_1201": {
+      "skipped": true,
+      "status": "skipped",
+      "checked_at": "2026-11-28T16:08:21+09:00",
+      "label": "@keco_puru 한국환경공단수능 끝 하고 싶은 일 댓글+친구 태그 · 커피 5명"
+    },
+    "fomo_foundation_1127b": {
+      "skipped": true,
+      "status": "skipped",
+      "checked_at": "2026-11-28T16:10:09+09:00",
+      "label": "@fomo_foundation · 일제강제동원피해자지원재단SNS 친구가 되어주세요(팔로우 인증) · 이디야 아메리카노 30명"
+    },
+    "kimje_1127": {
+      "skipped": true,
+      "status": "skipped",
+      "checked_at": "2026-11-28T16:14:48+09:00",
+      "label": "김제시스마트도시계획 수립 시민 설문 · 커피 기프티콘 100명"
+    },
+    "ok_hira_1201": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-28T16:21:07+09:00",
+      "label": "@ok_hira · 건강보험심사평가원2026 SNS 만족도 조사 · 네이버페이 5천 원 100명"
+    },
+    "inno_aca_1129": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T19:45:55+09:00",
+      "label": "@inno.aca 코디세이SNS 만족도 조사 · 네이버페이 5천 원 30명"
+    },
+    "jejudata_1129": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T19:56:00+09:00",
+      "label": "11월 제주 관광 데이터 한 판! · 네이버페이 1만 원 50명 (퀴즈 14145/85020 · 11/29 19:56 제출)",
+      "post": "https://form.naver.com/response/Acqa09N0K21"
+    },
+    "hwaseong_1129": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T19:56:00+09:00",
+      "label": "특별한 화성소식 만족도 조사 · 치킨 2만/커피 1만 (12문항 · 11/29 19:56 제출)",
+      "post": "https://form.naver.com/response/3JIithovX6C"
+    },
+    "bojo_1130": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T20:22:10+09:00",
+      "label": "보조금통합포털 만족도 설문조사모바일 기프티콘 1만 원 50명"
+    },
+    "icouncil_1130": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T20:23:05+09:00",
+      "label": "인천의정소식 165호 · 의회 속 숨은 공간 찾기소정의 상품 6명 · 퀴즈"
+    },
+    "daejeonai_1130": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T20:23:20+09:00",
+      "label": "대전아이 플랫폼 이용자 만족도 조사치킨·햄버거·커피 세트 100명"
+    },
+    "kict_1130": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T20:23:40+09:00",
+      "label": "한국건설기술연구원 대표 홈페이지 만족도투썸 아메리카노 R 100명"
+    },
+    "hackr_official_1130": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T20:23:53+09:00",
+      "label": "한복진흥센터2026 SNS 만족도 조사 · 올리브영 모바일 상품권 2만 원권 25명"
+    },
+    "mogef_youth_quiz_1130": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T20:30:00+09:00",
+      "label": "성평등가족부 · 청소년 알바 퀴즈수능 끝! 알바 시작! · 커피·제과 상품권 1만 10명 + 제과 5천 80명"
+    },
+    "jejudata_big_1130": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T20:28:00+09:00",
+      "label": "제주관광빅데이터플랫폼 2차 만족도 · 네이버페이 1만 원 100명 (32문항 · 11/29 20:28 제출)",
+      "post": "https://form.naver.com/response/EzI16zSwnki"
+    },
+    "gjsiseol_org_1201": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T20:31:00+09:00",
+      "label": "광진구시설관리공단 기관 인지도 조사 · 신세계상품권 1만 원 50명 (31문항 · 11/29 20:31 제출)",
+      "post": "https://form.naver.com/response/HXBt8IefE0U"
+    },
+    "kocca_data_1201": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T20:32:00+09:00",
+      "label": "한국콘텐츠진흥원 공공데이터 수요조사 · 배민 1만 원 200명 (발표 12/3 · 11/29 20:32 제출)",
+      "post": "https://form.naver.com/response/9P7CNgQ1QWl"
+    },
+    "aieth_quiz_1204": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T20:33:00+09:00",
+      "label": "2026 인공지능 윤리 소통채널 퀴즈 · 올리브영·네이버페이 1만 원 각 100명 (발표 12/8 · 11/29 20:33 제출)",
+      "post": "https://form.naver.com/response/4w7LmADqqX3"
+    },
+    "kmrb_1204": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T20:36:00+09:00",
+      "label": "영상물등급위원회 누리집 만족도 · 영화관람권 추첨 (26문항 · 11/29 20:36 제출)",
+      "post": "https://form.naver.com/response/8qkHhwrrub0"
+    },
+    "gjsiseol_media_1204": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T20:38:00+09:00",
+      "label": "광진구시설관리공단 뉴미디어 만족도 · 스타벅스 커피 50명 (21문항 · 11/29 20:38 제출)",
+      "post": "https://form.naver.com/response/LdacHg2nAVq"
+    },
+    "unikorea_nk_1204": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T20:39:00+09:00",
+      "label": "통일부 북한정보포털 설문조사 · 모바일 상품권 300명 (16문항 · 11/29 20:39 제출)",
+      "post": "https://nkinfo.unikorea.go.kr/nkp/main/portalMain.do"
+    },
+    "nps_earphone_1207": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T20:30:00+09:00",
+      "label": "국민연금공단 홈페이지 만족도 조사 · 블루투스 무선 이어폰 100명 (은비 님 직접 제출 · 발표 12/9)",
+      "post": "https://www.nps.or.kr/comm/pop/getOHAH0096P1.do"
+    },
+    "ktxgongju_1130": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T20:53:39+09:00",
+      "label": "@ktxgongju · KTX 공주역 빈칸 채우기 · 네이버페이 1만 원 10명 (은비 님 직접 제출 · 발표 12/11)"
+    },
+    "dongteuneun_gangwon_1129": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T20:53:42+09:00",
+      "label": "@rising_gangwon · 동트는 강원 11월 퀴즈 · BBQ 3·아메 59·달력 200명 (은비 님 직접 제출 · 발표 12/4)"
+    },
+    "dpfc_or_kr_1130": {
+      "skipped": true,
+      "status": "skipped",
+      "checked_at": "2026-11-29T20:54:13+09:00",
+      "label": "@dpfc.or.kr · 대구공공시설관리공단11월 네 번째 수상 기념 · 컴포즈커피 아메리카노 15명"
+    },
+    "ilovewood_korea_1130": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T20:58:46+09:00",
+      "label": "@ilovewood_korea · 산림청 I LOVE WOOD 대국민 설문조사 · GS25 5천 원 100명 (24문항 · 11/29 20:53 제출 완료)",
+      "post": "https://docs.google.com/forms/d/e/1FAIpQLSfnA50_Nh-aSNdCfmfQ_J2md7cVMFyYAxxNvfCrZLANJHIVZQ/viewform"
+    },
+    "kisa118_1130": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T20:58:46+09:00",
+      "label": "@kisa118_ · 한국인터넷진흥원 개인정보 보호 유형 테스트 · 커피 교환권 1,000명 (결과 '개인정보 FM' · 11/29 20:58 제출 완료)",
+      "post": "https://smore.im/quiz/BGAAfLnyPx"
+    },
+    "impfood_quiz_1130": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T20:58:46+09:00",
+      "label": "식품의약품안전처 수입식품정보마루 퀴즈 · 케이크 기프티콘 50명 (3문항 · 11/29 20:54 제출 완료)",
+      "post": "https://docs.google.com/forms/d/e/1FAIpQLSdHe3YDU9uvgH-8-Izpl3Hy4xVuVjRZUuEuCqVkZUQHQMIQFg/viewform"
+    },
+    "kordi_senior_1129": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-11-29T20:58:46+09:00",
+      "label": "한국노인인력개발원 2026 SNS 만족도 조사 · 아메리카노 200명 (이미 참여 완료 · 중복 참여 차단)"
+    },
+    "milkcommittee_1129": {
+      "skipped": true,
+      "status": "skipped",
+      "checked_at": "2026-11-29T20:58:46+09:00",
+      "label": "우유자조금 K-MILK 인증마크 퀴즈 · 네이버페이 2만 10명 등 (밀키하우스 회원가입 필수 → 패스)"
+    },
+    "gov_korea_1213": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-01T19:13:17+09:00",
+      "label": "@gov_korea · 2026 정부 디지털 소통 활동 온라인 평가 · 온누리상품권 3만 50명+커피 450명 · 12/13 마감"
+    },
+    "korean_templefood_1203": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-01T20:03:28+09:00",
+      "label": "@korean_templefood · 템플스테이·사찰음식 SNS 만족도 조사 · 네이버페이 1만 50명"
+    },
+    "cyberedu_1206": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-01T20:03:28+09:00",
+      "label": "사이버진로교육센터 · 이모지 퀴즈 · 컴포즈 아메 600명"
+    },
+    "chukpyeong_survey_1210": {
+      "done": true,
+      "checked_at": "2026-12-01T23:19:00+09:00",
+      "label": "@chukpyeong_official · 축산물품질평가원 홍보 만족도 조사 · 투썸 5천원 40명"
+    },
+    "seouldanurim_1206": {
+      "done": true,
+      "checked_at": "2026-12-01T23:19:00+09:00",
+      "label": "@seouldanurim · 서울다누림관광 산타 다님이를 찾아라 · 115명"
+    },
+    "chilgok_awards_1206": {
+      "done": true,
+      "checked_at": "2026-12-01T23:19:00+09:00",
+      "label": "@lucky7_chilgok · 칠곡군 2026 칠곡여행 SNS 어워즈 · 114명"
+    },
+    "independencehall_1206": {
+      "done": false,
+      "status": "pending",
+      "checked_at": "2026-12-03T10:35:00+09:00",
+      "label": "@koreai815 독립기념관 SNS 만족도 조사 · 커피 쿠폰 100명 · 네이버폼(팔로우 인증샷 필요) · 12/6 마감"
+    },
+    "mofe_wageguard_1207": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-03T23:52:58+09:00",
+      "label": "@mofekorea · 재정경제부 월급방위대 TF 대국민 의견수렴 · 커피 쿠폰 30명"
+    },
+    "fowi_healing_1224": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-04T00:02:53+09:00",
+      "label": "@healing_fowi · 국립산림치유원 겨울 숲 크리스마스 댓글 이벤트 · 커피&케이크 세트 10명"
+    },
+    "ulsancity_1206": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-04T00:03:41+09:00",
+      "label": "@ulsancity · 울산광역시 간절곶 소망우체통 2027 새해 소원 · 피자헛·BBQ 20명"
+    },
+    "mfds_korea_1203": {
+      "skipped": true,
+      "status": "skipped",
+      "checked_at": "2026-12-04T00:00:00+09:00",
+      "label": "식품의약품안전처 · 영양표시 퀴즈 · 메가커피 5천 원 60명"
+    },
+    "daegucity_official_1203": {
+      "skipped": true,
+      "status": "skipped",
+      "checked_at": "2026-12-04T00:01:00+09:00",
+      "label": "@daegucity_official · 대구광역시SNS 만족도 조사 · 메가커피 아메리카노 100명"
+    },
+    "hf_365_1208": {
+      "skipped": true,
+      "status": "skipped",
+      "checked_at": "2026-12-04T00:02:00+09:00",
+      "label": "한국주택금융공사HF 365 금융사기 예방수칙 댓글 · 투썸 아메리카노 100명"
+    },
+    "kspo_valuequest_1208": {
+      "skipped": true,
+      "status": "skipped",
+      "checked_at": "2026-12-04T00:03:00+09:00",
+      "label": "국민체육진흥공단 KSPO나와 닮은 핵심가치 찾기 · 모바일 커피 5천 200명"
+    },
+    "anseong_city_1214": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-04T00:04:00+09:00",
+      "label": "안성시청(안녕안성)2026 안성시 SNS 만족도 조사 · 네이버페이 2만 5·1만 5·메가커피 100명"
+    },
+    "bucheon_official_1204": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-04T00:35:00+09:00",
+      "label": "@bucheon_official 부천시 · 2026 부천 10대 뉴스 투표 · 컴포즈 자몽허니블랙티 50명 (12/4 00:35 네이버폼 제출 완료)",
+      "post": "https://form.naver.com/response/HjXHxmEm395"
+    },
+    "kpipa_1206": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-04T00:36:00+09:00",
+      "label": "한국출판문화산업진흥원 2026 출판N 만족도조사 · 투썸 커피 쿠폰 30명 (16문항 · 12/4 00:36 제출)",
+      "post": "https://form.naver.com/response/A8BaJ0ZZlk4"
+    },
+    "busanfilm_1206": {
+      "done": true,
+      "checked_at": "2026-12-04T00:55:05+09:00",
+      "label": "@busan_film_commission · 부산영상위원회 SNS 만족도 조사 · CGV 2인 5명·배민 1만 8명·투썸 10명"
+    },
+    "kicece_1211": {
+      "done": true,
+      "checked_at": "2026-12-04T00:55:05+09:00",
+      "label": "@kicece.or.kr · 한국영유아보육·교육진흥원 보육통계 카드뉴스 · GS25 7천"
+    },
+    "incheon_waterworks_1213": {
+      "done": true,
+      "checked_at": "2026-12-04T01:05:29+09:00",
+      "label": "인천상수도사업본부 · 인천하늘수 SNS 만족도 조사 · 네이버페이 5천 30명"
+    },
+    "arko_sns_1214": {
+      "done": true,
+      "checked_at": "2026-12-04T01:05:29+09:00",
+      "label": "한국문화예술위원회 · SNS 채널 만족도 설문 · 투썸 선착순 150·올영 1만 26"
+    },
+    "suncheon_library_1215": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-04T10:34:30+09:00",
+      "label": "순천시립도서관 이용자 만족도 · 다이소 5천 200명 · 12/15"
+    },
+    "junggu_sunsin_1220": {
+      "done": true,
+      "checked_at": "2026-12-04T11:21:17+09:00",
+      "label": "@junggu4u · 중구 충무로프렌즈 「순신의 동작에 한마디」 · 투썸 아메리카노 500명"
+    },
+    "junggu_samhaengsi_1220": {
+      "done": true,
+      "checked_at": "2026-12-04T11:21:17+09:00",
+      "label": "@junggu4u · 중구 「이순신·고복희 삼행시 짓기」 · 투썸 아메리카노 500명"
+    },
+    "gyeyang_tour_1216": {
+      "done": true,
+      "checked_at": "2026-12-04T11:21:17+09:00",
+      "label": "인천 계양구 관광 활성화 설문 · 네이버페이 1만 100명+투썸 200명"
+    },
+    "mois_homepage_1206": {
+      "done": true,
+      "checked_at": "2026-12-04T11:21:17+09:00",
+      "label": "행정안전부 대표 홈페이지 이용자 만족도 · 커피 1만원권 200명"
+    },
+    "junggu_gwangjang_1220": {
+      "done": true,
+      "checked_at": "2026-12-04T11:21:17+09:00",
+      "label": "@junggu4u · 2026 중구 소식지 「중구광장」 구민 만족도 · 이디야 100명"
+    },
+    "koreadca_1213": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-05T00:01:53+09:00",
+      "label": "@koreadca · 질병관리청 SNS 만족도네이버페이 1만원 · 50명 · 마감 12/13"
+    },
+    "korea_fire_119_1213": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-05T00:08:22+09:00",
+      "label": "@korea_fire_119 · 소방청 SNS 만족도 조사올리브영 5천 26·GS25 3천 64·메가커피 500 · 마감 12/13"
+    },
+    "sciencefriends_1213": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-05T00:18:13+09:00",
+      "label": "@sciencefriends_original · 사이언스올 이용 만족도네이버페이 2만 10·5천 200 · 마감 12/13"
+    },
+    "daejeonacf_1208": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-05T00:20:49+09:00",
+      "label": "@daejeonacf · 대전문화재단아임일리터 아메리카노 · 150명 · 마감 12/8 24:00"
+    },
+    "incheon_port_authority_1211": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-05T00:26:45+09:00",
+      "label": "@incheon_port_authority · 인천항만공사소통수준검사 설문 · 커피 기프티콘 400명"
+    },
+    "gbsinbo_official_1204": {
+      "skipped": true,
+      "status": "skipped",
+      "checked_at": "2026-12-05T00:27:06+09:00",
+      "label": "@gbsinbo_official · 경북신용보증재단브이로그 영상 퀴즈 · 네이버페이 1만 원 100명"
+    },
+    "primeministerkr_1213": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-05T13:04:35+09:00",
+      "label": "@primeministerkr · 국무조정실 소통채널 만족도 조사",
+      "note": "2026 소통채널 만족도 조사 10페이지 제출 완료(네이버폼 AOMyFsxvyFC) · 발표 12/15"
+    },
+    "busanstartup_1207": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-05T13:25:00+09:00",
+      "label": "@busanstartup · 비스타트업 2026 SNS 채널 만족도 조사CJ기프트카드 1만 원 25명"
+    },
+    "moel_tomorrow_1208": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-05T13:25:00+09:00",
+      "label": "@moel.tomorrow · 고용노동부나만의 큰다(KNDA) 코드 테스트 인증 · 투썸 1만 원 100명"
+    },
+    "gbdc_hauri_1213": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-05T13:25:00+09:00",
+      "label": "경상북도개발공사2027 보고 싶은 콘텐츠 댓글 · 네페 3만 40·GS25 1만 100·에어팟5 1"
+    },
+    "creatorstudio_busan_1223": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-05T13:25:00+09:00",
+      "label": "@creatorstudio_sangsangplus · 크리에이터 스튜디오 상상플러스 부산12월 크리스마스 이벤트 · KFC 징거박스 5명"
+    },
+    "ktv_event_1207": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-05T15:10:00+09:00",
+      "label": "KTV 국민방송 연말 온라인 이벤트 · BBQ 황금올리브치킨순살 100명"
+    },
+    "foodpolis_name_1206": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-05T21:00:00+09:00",
+      "label": "한국식품산업클러스터진흥원(식품진흥원) 영문 명칭 대국민 공모 · 참여상 커피 5천 원 100명+우수 10건 5만 원 · 12/5 제출(제안 KOFGA)"
+    },
+    "nsic_portal_1206": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-05T21:00:00+09:00",
+      "label": "원자력안전정보공유포털 홍보·콘텐츠 접촉 경험 설문 · 올리브영 1만 원 100명 · 12/5 제출"
+    },
+    "readingin_1206": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-05T21:00:00+09:00",
+      "label": "독서IN 홈페이지 만족도 조사 · 메가커피 아메리카노 50명 · 12/5 제출"
+    },
+    "gbnadri_1207": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-05T21:00:00+09:00",
+      "label": "경북나드리 웰니스 관광지 투표 · 에어팟프로3 1명·올리브영 5만 4·신세계 1만 10·네페 1만 10 · 12/5 제출"
+    },
+    "ggtour_or_kr_1206": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-05T23:10:00+09:00",
+      "label": "경기관광공사 경기관광 플랫폼 이용 만족도 · 여기어때 5만 원 50명+컴포즈 500명 (12/5 제출)"
+    },
+    "gjmhc_1206": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-05T23:10:00+09:00",
+      "label": "광주광역정신건강복지센터 홈페이지 만족도 · 올리브영 5천 원 60명 (12/5 제출)"
+    },
+    "krrail_cheolgil_1206": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-05T23:10:00+09:00",
+      "label": "국가철도공단 2026 「철길로 미래로」 독자 만족도 · 10문항 (12/5 제출)"
+    },
+    "kha_metrix_1206": {
+      "skipped": true,
+      "status": "skipped",
+      "checked_at": "2026-12-05T23:10:00+09:00",
+      "label": "국가유산진흥원 홈페이지 만족도 · 기프티콘 100명 (캡차로 중단 · 은비 님 제외 지시)"
+    },
+    "unesco_newsletter_1210": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-06T19:13:00+09:00",
+      "label": "유네스코한국위원회 뉴스레터 구독자 설문조사 · 배민 1만 원 50명 · 12/6 19:13 구글폼 제출(6페이지)"
+    },
+    "ddalkak_bucheon_pr_1206": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 부천시 · 2026 시정홍보 인지도 설문 · 메가MGC커피 메가 꿀 조합 세트 30명 · 마감 12/6 · 발표 2026.12.11(금)",
+      "prize": "메가MGC커피 메가 꿀 조합 세트 30명",
+      "announce": "2026.12.11(금)",
+      "url": "https://ddalkak.work/events/bucheon-pr-survey-2611",
+      "source": "ddalkak.work"
+    },
+    "ddalkak_gov_senior_1206": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 대한민국 정부 · 어르신 지원 정책 홍보 캠페인 설문 · 백화점 상품권 1만원권 10명 · 마감 12/6 · 발표 2026.12.11(금), 개별 안내",
+      "prize": "백화점 상품권 1만원권 10명",
+      "announce": "2026.12.11(금), 개별 안내",
+      "url": "https://ddalkak.work/events/gov-senior-policy-campaign-survey-2611",
+      "source": "ddalkak.work"
+    },
+    "ddalkak_namyangju_yearend_1206": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 남양주시 · 2026 연말 정산 키워드 이벤트 · 네이버페이 포인트 쿠폰 5,000원 40명 · 마감 12/6 · 발표 2026.12.9(수)",
+      "prize": "네이버페이 포인트 쿠폰 5,000원 40명",
+      "announce": "2026.12.9(수)",
+      "url": "https://ddalkak.work/events/namyangju-year-end-keyword-2611",
+      "source": "ddalkak.work"
+    },
+    "ddalkak_at_strategy_1208": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 한국농수산식품유통공사 · 2026 중장기경영전략 2차 설문 · 커피쿠폰 100명 · 마감 12/8 22:00 · 발표 공지에 없음",
+      "prize": "커피쿠폰 100명",
+      "announce": "공지에 없음",
+      "url": "https://ddalkak.work/events/at-midterm-strategy-survey-2611",
+      "source": "ddalkak.work"
+    },
+    "ddalkak_anyang_newsletter_1208": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 안양시 · 우리안양 소식지 설문(내가 안양을 좋아하는 이유) · 커피 기프티콘 100명 · 마감 12/8 · 발표 개별 문자",
+      "prize": "커피 기프티콘 100명",
+      "announce": "개별 문자",
+      "url": "https://ddalkak.work/events/anyang-newsletter-reason-2612",
+      "source": "ddalkak.work"
+    },
+    "ddalkak_kdca_health_1209": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 질병관리청 · 건강 궁금증 톡(Talk) 국민제안 · 모바일 커피 쿠폰 2만원권 50명 · 마감 12/9 18:00 · 발표 2026.12.16(수), 개별 안내, 질병관리청 블로그 게시",
+      "prize": "모바일 커피 쿠폰 2만원권 50명",
+      "announce": "2026.12.16(수), 개별 안내, 질병관리청 블로그 게시",
+      "url": "https://ddalkak.work/events/kdca-health-question-survey-2611",
+      "source": "ddalkak.work"
+    },
+    "ddalkak_ggac_sns_1209": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 경기아트센터 · SNS 채널 이용자 만족도 · 굽네 치킨 세트 2만원 상당 5명 · 마감 12/9 · 발표 2026.12.23(수), 경기아트센터 SNS 채널 게시",
+      "prize": "굽네 치킨 세트 2만원 상당 5명",
+      "announce": "2026.12.23(수), 경기아트센터 SNS 채널 게시",
+      "url": "https://ddalkak.work/events/ggac-sns-survey-2611",
+      "source": "ddalkak.work"
+    },
+    "ddalkak_jfac_pr_1210": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 종로문화재단 · 홍보채널 만족도 조사 · 모바일 쿠폰 100명 · 마감 12/10 23:30 · 발표 2026.12.15(화)",
+      "prize": "모바일 쿠폰 100명",
+      "announce": "2026.12.15(화)",
+      "url": "https://ddalkak.work/events/jfac-pr-channel-survey-2612",
+      "source": "ddalkak.work"
+    },
+    "ddalkak_workwear_public_1210": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 한국건설기술인협회 · 건설현장 워크웨어 대국민 설문 · 커피 기프티콘 당첨 인원 공지에 없음 · 마감 12/10 · 발표 공지에 없음",
+      "prize": "커피 기프티콘 당첨 인원 공지에 없음",
+      "announce": "공지에 없음",
+      "url": "https://ddalkak.work/events/kocea-workwear-public-survey-2612",
+      "source": "ddalkak.work"
+    },
+    "ddalkak_kofice_archive_1210": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 한국국제문화교류진흥원 · 한류 조사연구 아카이브 만족도 · 투썸플레이스 아메리카노 기프티콘 30명 · 마감 12/10 · 발표 개별 안내",
+      "prize": "투썸플레이스 아메리카노 기프티콘 30명",
+      "announce": "개별 안내",
+      "url": "https://ddalkak.work/events/kofice-archive-survey-2612",
+      "source": "ddalkak.work"
+    },
+    "ddalkak_tongyeong_seafood_1210": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 통영시 · 통영 명품 수산물 선정 설문 · 스타벅스 5,000원 교환권 100명 · 마감 12/10 · 발표 2026.12.23(수), 통영시 누리집 게시, 개별 문자",
+      "prize": "스타벅스 5,000원 교환권 100명",
+      "announce": "2026.12.23(수), 통영시 누리집 게시, 개별 문자",
+      "url": "https://ddalkak.work/events/tongyeong-seafood-survey-2612",
+      "source": "ddalkak.work"
+    },
+    "ddalkak_nier_homepage_1213": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 국립환경과학원 · 대표홈페이지 서비스 만족도 · 기프티콘 50명 · 마감 12/13 18:00 · 발표 국립환경과학원 대표홈페이지 공지 게시",
+      "prize": "기프티콘 50명",
+      "announce": "국립환경과학원 대표홈페이지 공지 게시",
+      "url": "https://ddalkak.work/events/nier-homepage-survey-2612",
+      "source": "ddalkak.work"
+    },
+    "ddalkak_anyang_top10_1213": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 안양시 · 시민이 뽑은 10대 뉴스 투표 · 메가커피 기프티콘 50명 · 마감 12/13 · 발표 공지에 없음",
+      "prize": "메가커피 기프티콘 50명",
+      "announce": "공지에 없음",
+      "url": "https://ddalkak.work/events/anyang-top10-news-vote-2612",
+      "source": "ddalkak.work"
+    },
+    "ddalkak_bpa_northport_1213": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 부산항만공사 · 북항 재개발사업 국민체감도 설문 · 커피 쿠폰 50명 · 마감 12/13 · 발표 공지에 없음",
+      "prize": "커피 쿠폰 50명",
+      "announce": "공지에 없음",
+      "url": "https://ddalkak.work/events/busan-north-port-survey-2611",
+      "source": "ddalkak.work"
+    },
+    "ddalkak_daeguopera_sns_1213": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 대구오페라하우스 · SNS 만족도 조사 · 배달의민족 상품권 1만원권 10명 · 마감 12/13 · 발표 2026.12.14(월)",
+      "prize": "배달의민족 상품권 1만원권 10명",
+      "announce": "2026.12.14(월)",
+      "url": "https://ddalkak.work/events/daegu-opera-sns-survey-2611",
+      "source": "ddalkak.work"
+    },
+    "ddalkak_modu_card_1213": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 대한민국 정부 · 모두의 카드 영상 캠페인 설문 · 백화점 상품권 3만원권 5명 · 마감 12/13 · 발표 2026.12.18(금), 개별 안내",
+      "prize": "백화점 상품권 3만원권 5명",
+      "announce": "2026.12.18(금), 개별 안내",
+      "url": "https://ddalkak.work/events/gov-modu-card-video-survey-2612",
+      "source": "ddalkak.work"
+    },
+    "ddalkak_gwangsan_sns_1213": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 전남광주 광산구 · SNS 채널 만족도 조사 · 배달앱 모바일쿠폰 1만원 100명 · 마감 12/13 · 발표 2026.12.15(화), 광산구 블로그, 카카오톡채널 게시, 개별 문자",
+      "prize": "배달앱 모바일쿠폰 1만원 100명",
+      "announce": "2026.12.15(화), 광산구 블로그, 카카오톡채널 게시, 개별 문자",
+      "url": "https://ddalkak.work/events/gwangsan-sns-survey-2612",
+      "source": "ddalkak.work"
+    },
+    "ddalkak_nlk_quiz_1214": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 국립중앙도서관 · 오늘의 도서관 12월호 읽으면 보이는 퀴즈 · 커피 기프티콘 1만원 상당 2명 · 마감 12/14 · 발표 소식지 다음 호 게재, 개별 연락",
+      "prize": "커피 기프티콘 1만원 상당 2명",
+      "announce": "소식지 다음 호 게재, 개별 연락",
+      "url": "https://ddalkak.work/events/nlk-today-library-quiz-2612",
+      "source": "ddalkak.work"
+    },
+    "ddalkak_mois_goodprice_1216": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 행정안전부 · 착한가격업소·홈페이지 이용자 만족도 · 모바일 아이스크림 상품권 1만원 3명 · 마감 12/16 · 발표 착한가격업소 누리집 공지사항 게시",
+      "prize": "모바일 아이스크림 상품권 1만원 3명",
+      "announce": "착한가격업소 누리집 공지사항 게시",
+      "url": "https://ddalkak.work/events/mois-goodprice-survey-2611",
+      "source": "ddalkak.work"
+    },
+    "ddalkak_seocho_stats_1218": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 서초여성가족플라자 잠원센터 · 12월호 서초구 통계 퀴즈 · 커피 기프티콘 당첨 인원 공지에 없음 · 마감 12/18 · 발표 2026.12.21(월), 개별 문자",
+      "prize": "커피 기프티콘 당첨 인원 공지에 없음",
+      "announce": "2026.12.21(월), 개별 문자",
+      "url": "https://ddalkak.work/events/seocho-stat-ox-quiz-2612",
+      "source": "ddalkak.work"
+    },
+    "ddalkak_daedeok_crossword_1220": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 대덕구 · 대덕라이프 12월호 십자말풀이 · 기프티콘 품목 공지에 없음 당첨 인원 공지에 없음 · 마감 12/20 23:30 · 발표 개별 문자",
+      "prize": "기프티콘 품목 공지에 없음 당첨 인원 공지에 없음",
+      "announce": "개별 문자",
+      "url": "https://ddalkak.work/events/daedeok-life-crossword-2612",
+      "source": "ddalkak.work"
+    },
+    "ddalkak_seoulmetro_care_1220": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T00:16:41+09:00",
+      "label": "[딸깍] 서울교통공사 · 교통약자 배려문화·임산부 배려석 설문 · 올리브영 모바일 상품권 5,000원권 50명 · 마감 12/20 · 발표 2026.12.30(수), 서울교통공사 누리집 공지사항 게시",
+      "prize": "올리브영 모바일 상품권 5,000원권 50명",
+      "announce": "2026.12.30(수), 서울교통공사 누리집 공지사항 게시",
+      "url": "https://ddalkak.work/events/seoulmetro-priority-seat-survey-2612",
+      "source": "ddalkak.work"
+    },
+    "pocheon_news_1210": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T14:55:00+09:00",
+      "label": "포천시 2026 10대 뉴스 선정·시민 의견 조사 · CU 1만 원 100명+키링 20명 (12/7 제출)"
+    },
+    "mogef_home_1220": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T14:55:00+09:00",
+      "label": "성평등가족부 대표 누리집 이용 만족도 조사 · 커피·제과 1만 원 300명 (12/7 제출)"
+    },
+    "gwangmyeong_news_1210": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T20:50:00+09:00",
+      "label": "2026 광명시 10대 뉴스 선정 설문 · 커피 기프티콘 500명 · 12/10 마감 (12/7 네이버폼 제출 완료)"
+    },
+    "kyobo_ox_1210": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T20:50:00+09:00",
+      "label": "교보교육재단 소년보호교육 OX 퀴즈 · 커피 1만 원 300명 · 12/10 마감 (12/7 7문항 정답 제출 완료)"
+    },
+    "busan_env_sns_1210": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T20:50:00+09:00",
+      "label": "2026 부산환경공단 SNS 만족도 조사 · 배민 1만 원 40명 · 12/10 마감 · 발표 12/11 (12/7 구글폼 제출 완료)"
+    },
+    "ssalyeok_exam_1214": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T20:50:00+09:00",
+      "label": "2026 쌀력고사 듣기평가 (한국쌀산업연합회) · 네이버페이 5천 원 1,000명 · 12/14 마감 · 발표 12/17 (12/7 4문항 응시 제출)"
+    },
+    "bookstore_on_1220": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T20:50:00+09:00",
+      "label": "서점ON 2026 서비스 이용자 만족도 · 다이소 5천 원 100명 · 12/20 마감 (12/7 구글폼 7페이지 제출 완료)"
+    },
+    "kmrb_sns_1213": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T23:20:00+09:00",
+      "label": "영상물등록위원회 SNS 이용자 만족도 조사 · 컬쳐랜드 2만 30명 + 투썸 스초생 5명 · 12/7 23:20 구글폼 제출"
+    },
+    "incheon_culture_1215": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T20:19:18+09:00",
+      "label": "인천문화재단온라인 홍보채널 만족도 · GS25 1만 100명 · 12/7 20:02 설문 제출 + @ifacpr 팔로우·❤️"
+    },
+    "gwangju_lifelong_1208": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T20:19:18+09:00",
+      "label": "광주인재평생교육진흥원ACE 예비설문 · 네페 5천 120명 · 12/7 20:14 109문항 제출"
+    },
+    "arte_kaces_1213": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-08T00:52:35+09:00",
+      "label": "한국문화예술교육진흥원SNS 만족도(빔프로젝터) · 12/8 00:52 7페이지 전 문항 제출 완료(답변 제출 확인)"
+    },
+    "nhrc_quiz_1210": {
+      "pending": true,
+      "status": "blocked",
+      "checked_at": "2026-12-07T20:19:18+09:00",
+      "label": "국가인권위원회이주인권 초성퀴즈(보조배터리) · 상세 주소 필수로 은비 님 입력 대기"
+    },
+    "ermon_s20_1213": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-07T20:19:18+09:00",
+      "label": "에르먼(ERMON)S20 컬러명 퀴즈 · @min2lwkd 팔로우·❤️·정답 프로스트 민트 댓글·내 댓글❤️ (12/13 마감)"
+    },
+    "gangwon_culture_1208": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-08T13:17:11+09:00",
+      "label": "강원문화재단 · 2026 고객만족도 조사(외부) · 커피 쿠폰 100명"
+    },
+    "asia_gwangju_sns_1221": {
+      "done": true,
+      "checked_at": "2026-12-08T13:15:00+09:00",
+      "label": "아시아문화중심도시 광주 · SNS 콘텐츠 만족도 조사 · 네이버페이 1만 원 20명"
+    },
+    "no_alcohol_1213": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-09T01:36:00+09:00",
+      "label": "무음모드ON(보건복지부·한국건강증진개발원) · SNS 채널 만족도 조사 · 편의점 상품권 5천 원 60명 · 설문 5문항 은비 님 직접 제출 + '참여 완료' 댓글·❤️ 완료"
+    },
+    "nowon_saehae_1216": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-09T14:54:00+09:00",
+      "label": "노원구 2027 새해 소망 댓글 이벤트 · 커피 교환권 5천원 250명 · 12/16 마감 · 12/18 17:00 노원NOW 유튜브 발표 (12/9 14:54 구글폼 제출 완료)"
+    },
+    "drought_survey_1209": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-09T15:06:19+09:00",
+      "label": "국가가뭄정보분석센터 · 국가가뭄정보포털 서비스 만족도 조사 · 갤럭시 버즈4 프로1·에어팟5 2·스벅 1만 100명 · 12/9 은비 님 직접 제출 완료"
+    },
+    "seocho_news_1210": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-09T15:07:45+09:00",
+      "label": "서초구 · 2026 서초 10대 뉴스 투표 · 커피 기프티콘 300명 · 마감 12/10 · 발표 12/18 홈페이지 게시·개별 통보 · 12/9 은비 님 직접 제출 완료",
+      "prize": "커피 기프티콘 300명",
+      "announce": "2026.12.18, 서초구 홈페이지 게시·개별 통보",
+      "url": "https://www.seocho.go.kr/site/seocho/ex/poll/PollUserFForm.do?plIdx=PL00000248&searchType=V",
+      "source": "seocho.go.kr"
+    },
+    "jeonbuk_tour_1210": {
+      "done": true,
+      "status": "done",
+      "checked_at": "2026-12-09T15:35:00+09:00",
+      "label": "전북관광마케팅 · 가로세로 문학여행 퀴즈 · 뚜레쥬르 홀리데이 스트로베리 퀸 20명 · 마감 12/10 · 발표 12/11 · 12/9 은비 님 직접 제출 완료(정답 가로1 아리랑문학관 / 세로2 혼불문학관 + 팔로우 인증샷)",
+      "prize": "뚜레쥬르 홀리데이 스트로베리 퀸 20명",
+      "announce": "2026.12.11(금)",
+      "url": "https://form.naver.com/response/66uoSpDc5Wt",
+      "source": "form.naver.com"
+    }
+  },
+  "win_checks": {
+    "seodong_market_1123": {
+      "status": "win",
+      "checked_at": "2026-11-24T16:58:43+09:00",
+      "label": "@seodong.market · 익산 서동시장 먹거리길 명칭 공모",
+      "acct": "@seodong.market",
+      "post": "https://www.instagram.com/p/DgE3ytpFMYe/"
+    },
+    "hwaseong_center_1120": {
+      "status": "win",
+      "checked_at": "2026-11-24T16:58:00+09:00",
+      "label": "화성시중독관리통합지원센터 · 아메리카노 이벤트",
+      "post": "https://www.hsalcohol.kr/"
+    },
+    "changshin_official_1123": {
+      "status": "lose",
+      "unfollowed": true,
+      "checked_at": "2026-11-23T18:00:00+09:00",
+      "label": "@changshin_official · 창신 × 베르크 퀴즈",
+      "acct": "@changshin_official"
+    },
+    "koreaduck_official_1123": {
+      "status": "lose",
+      "checked_at": "2026-11-24T23:55:39+09:00",
+      "label": "@koreaduck_official · 수능 응원 깜짝 댓글 이벤트",
+      "acct": "@koreaduck_official",
+      "post": "https://www.instagram.com/p/DgG1cVTmKMb/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-11-25T18:01:44+09:00"
+    },
+    "all_that_dmz_1124": {
+      "status": "lose",
+      "checked_at": "2026-11-24T23:56:44+09:00",
+      "label": "@all_that_dmz · 평화누리길 기념품 퀴즈",
+      "acct": "@all_that_dmz",
+      "post": "https://www.instagram.com/p/DgHftIIEU5g/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-11-25T18:01:44+09:00"
+    },
+    "dangjin_dsa_1124": {
+      "status": "lose",
+      "checked_at": "2026-11-24T23:57:22+09:00",
+      "label": "@dangjin_dsa · 11월 팔로우 퀴즈 이벤트",
+      "acct": "@dangjin_dsa",
+      "post": "https://www.instagram.com/p/DgHiXfOk-AW/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-11-25T18:01:44+09:00"
+    },
+    "national_fitness_award_1125": {
+      "status": "lose",
+      "checked_at": "2026-11-25T21:31:50+09:00",
+      "label": "@national_fitness_award · 수능 응원 댓글",
+      "acct": "@national_fitness_award",
+      "post": "https://www.instagram.com/p/DfyTd86j-WN/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-11-26T18:04:45+09:00"
+    },
+    "kto_dg_yeojido_1125": {
+      "status": "lose",
+      "checked_at": "2026-11-25T21:32:06+09:00",
+      "label": "@kto_dg.yeojido · 대구경북 아닌 여행지 3곳 찾기",
+      "acct": "@kto_dg.yeojido",
+      "post": "https://www.instagram.com/p/DfyxR7DDcCQ/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-11-26T18:04:45+09:00"
+    },
+    "npstagram_1125": {
+      "status": "lose",
+      "checked_at": "2026-11-25T21:32:32+09:00",
+      "label": "@npstagram · 수능 응원 댓글",
+      "acct": "@npstagram",
+      "post": "https://www.instagram.com/p/Dfyje63nQvq/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-11-26T18:04:45+09:00"
+    },
+    "readinggate_official_1125": {
+      "status": "lose",
+      "checked_at": "2026-11-25T21:32:52+09:00",
+      "label": "@readinggate_official · 11월 정기 이벤트",
+      "acct": "@readinggate_official",
+      "post": "https://www.instagram.com/p/Dfn7t66jBTw/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-11-26T18:04:45+09:00"
+    },
+    "dj_junggu_official_1125": {
+      "status": "lose",
+      "checked_at": "2026-11-25T21:33:25+09:00",
+      "label": "@dj_junggu_official · 대전 중구 고향사랑기부제 돌림판",
+      "acct": "@dj_junggu_official",
+      "post": "https://www.instagram.com/p/Dfito4jOHt3/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-11-26T18:04:45+09:00"
+    },
+    "macc2030_1127": {
+      "status": "lose",
+      "checked_at": "2026-11-28T16:02:21+09:00",
+      "label": "행복청(macc2030) · 2026 만족도 설문조사 이벤트",
+      "acct": "행복청",
+      "post": "https://m.blog.naver.com/macc2030/224494541151",
+      "unfollowed": true,
+      "unfollowed_at": "2026-11-30T18:15:00+09:00",
+      "unfollow_note": "행복청 @happycitysejong_official 팔로우 중이 아니어서 취소 없음"
+    },
+    "mabiksns_1127": {
+      "status": "lose",
+      "checked_at": "2026-11-28T16:03:35+09:00",
+      "label": "@mabiksns · 서천 철새여행 댓글 이벤트",
+      "acct": "@mabiksns",
+      "post": "https://www.instagram.com/p/DgPM1ujM2M-/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-11-30T18:15:00+09:00",
+      "unfollow_note": "@min2lwkd 팔로우 취소 완료"
+    },
+    "hyundains_official_1127": {
+      "status": "lose",
+      "checked_at": "2026-11-28T16:03:36+09:00",
+      "label": "@hyundains_official · 초성 퀴즈(정답 '카무트')",
+      "acct": "@hyundains_official",
+      "post": "https://www.instagram.com/p/DgPRib9ts0k/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-11-30T18:15:00+09:00",
+      "unfollow_note": "@min2lwkd 팔로우 취소 완료"
+    },
+    "hamsoa_1127": {
+      "status": "lose",
+      "checked_at": "2026-11-28T16:03:52+09:00",
+      "label": "@hamsoa · 11월 겨울 필수템 댓글 이벤트",
+      "acct": "@hamsoa",
+      "post": "https://www.instagram.com/p/Df3fXMDCMdM/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-11-30T18:15:00+09:00",
+      "unfollow_note": "@min2lwkd 팔로우 취소 완료"
+    },
+    "jtsavingsbank_1126": {
+      "status": "win",
+      "checked_at": "2026-11-28T16:04:52+09:00",
+      "label": "@jtsavingsbank · 3초 퀴즈 (아동학대 예방)",
+      "acct": "@jtsavingsbank",
+      "post": "https://www.instagram.com/p/Df6amWiH5-X/"
+    },
+    "gimpo_official_1126": {
+      "status": "lose",
+      "checked_at": "2026-11-28T16:05:59+09:00",
+      "label": "@gimpo_official · 김포 가을 단풍 명소 추천",
+      "acct": "@gimpo_official",
+      "post": "https://www.instagram.com/p/DgMoERKPq7v/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-11-30T18:15:00+09:00",
+      "unfollow_note": "팔로우 중이 아니어서 취소 없음"
+    },
+    "hongjjajang_1126": {
+      "status": "lose",
+      "checked_at": "2026-11-28T16:06:15+09:00",
+      "label": "@2026_hongjjajang_official · 수능 응원 댓글",
+      "acct": "@2026_hongjjajang_official",
+      "post": "https://www.instagram.com/p/DgMSekCFaHA/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-11-30T18:15:00+09:00",
+      "unfollow_note": "팔로우 중이 아니어서 취소 없음"
+    },
+    "reb_kr_pr_1125": {
+      "status": "lose",
+      "checked_at": "2026-11-28T16:06:44+09:00",
+      "label": "@reb_kr_pr · SNS 이용자 만족도 조사",
+      "acct": "@reb_kr_pr",
+      "post": "https://www.instagram.com/p/DgKEGSzuhEx/"
+    },
+    "culture_portal_2nd_1130": {
+      "status": "lose",
+      "checked_at": "2026-11-30T13:50:20+09:00",
+      "label": "@culture_portal · 2026 2차 만족도 조사",
+      "acct": "@culture_portal",
+      "post": "https://www.instagram.com/p/DgWMvyOq0nJ/"
+    },
+    "kicet_ceramic_1130": {
+      "status": "lose",
+      "checked_at": "2026-12-01T20:52:48+09:00",
+      "label": "@kicet_ceramic · 압전 세라믹 퀴즈",
+      "acct": "@kicet_ceramic",
+      "post": "https://www.instagram.com/p/DgWLJiBk6qb/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-02T18:20:00+09:00"
+    },
+    "moipkorea_1130": {
+      "status": "lose",
+      "checked_at": "2026-12-01T20:54:15+09:00",
+      "label": "@moipkorea · 숨은 K 찾기 퀴즈",
+      "acct": "@moipkorea",
+      "post": "https://www.instagram.com/p/DgWLMC3halW/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-02T18:20:00+09:00"
+    },
+    "2027nonsanexpo_1130": {
+      "status": "lose",
+      "checked_at": "2026-12-01T20:54:28+09:00",
+      "label": "@2027nonsanexpo · D-100 댓글 이벤트",
+      "acct": "@2027nonsanexpo",
+      "post": "https://www.instagram.com/p/DgWLPzOEn98/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-02T18:20:00+09:00"
+    },
+    "gmcc_gwangju_1130": {
+      "status": "lose",
+      "checked_at": "2026-12-01T20:54:55+09:00",
+      "label": "@gmcc_gwangju · 광주도시공사에게 궁금한 점을 물어봐",
+      "acct": "@gmcc_gwangju",
+      "post": "https://www.instagram.com/p/DgW4XjYExJd/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-02T18:20:00+09:00"
+    },
+    "kihf_korea_official_1130": {
+      "status": "lose",
+      "checked_at": "2026-12-01T20:55:53+09:00",
+      "label": "@kihf_korea_official · 우리 가족에게 보내는 한마디",
+      "acct": "@kihf_korea_official",
+      "post": "https://www.instagram.com/p/DgXBDiikl4j/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-02T18:20:00+09:00"
+    },
+    "mogefkorea_official_1130": {
+      "status": "lose",
+      "checked_at": "2026-12-01T20:56:08+09:00",
+      "label": "@mogefkorea_official · 캐치평등 마인드 그림퀴즈",
+      "acct": "@mogefkorea_official",
+      "post": "https://www.instagram.com/p/DgWSBzwCRiA/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-04T18:15:38+09:00"
+    },
+    "hsmuseum0_1130": {
+      "status": "lose",
+      "checked_at": "2026-12-01T20:56:35+09:00",
+      "label": "@hsmuseum0 · 크리스마스 소원 이벤트",
+      "acct": "@hsmuseum0",
+      "post": "https://www.instagram.com/p/DgWfwjqlgKw/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-02T18:20:00+09:00"
+    },
+    "muju_county_1130": {
+      "status": "lose",
+      "checked_at": "2026-12-01T20:56:47+09:00",
+      "label": "@muju_county · 11월 커피 기프티콘",
+      "acct": "@muju_county",
+      "post": "https://www.instagram.com/p/DgWQrB0xmqB/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-02T18:20:00+09:00"
+    },
+    "together_gg.house_1201": {
+      "status": "lose",
+      "checked_at": "2026-12-01T20:56:56+09:00",
+      "label": "@together_gg.house · 겨울나기 꿀팁",
+      "acct": "@together_gg.house",
+      "post": "https://www.instagram.com/p/DgYqf0uyelB/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-02T18:20:00+09:00"
+    },
+    "ecoi2007_1201": {
+      "status": "lose",
+      "checked_at": "2026-12-01T20:57:06+09:00",
+      "label": "@ecoi2007 · 환경 밸런스게임",
+      "acct": "@ecoi2007",
+      "post": "https://www.instagram.com/p/DgZDy-nqNfx/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-02T18:20:00+09:00"
+    },
+    "atopyzerosuwon_1201": {
+      "status": "lose",
+      "checked_at": "2026-12-01T20:57:15+09:00",
+      "label": "@atopyzerosuwon · 친환경·저탄소 초성퀴즈",
+      "acct": "@atopyzerosuwon",
+      "post": "https://www.instagram.com/p/DgZHUcyE0s4/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-02T18:20:00+09:00"
+    },
+    "incheon_gov_1201": {
+      "status": "lose",
+      "checked_at": "2026-12-01T20:57:49+09:00",
+      "label": "@incheon_gov · 인천 여행 코스 추천",
+      "acct": "@incheon_gov",
+      "post": "https://www.instagram.com/p/DgZm5DOBSsz/"
+    },
+    "acrc0229_1201": {
+      "status": "lose",
+      "checked_at": "2026-12-01T20:58:05+09:00",
+      "label": "@acrc0229 · 눈 오면 걱정되는 곳 댓글",
+      "acct": "@acrc0229",
+      "post": "https://www.instagram.com/p/DgHMNIzE9dx/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-02T18:20:00+09:00"
+    },
+    "maniker_1202": {
+      "status": "lose",
+      "checked_at": "2026-12-02T17:46:41+09:00",
+      "label": "마니커 · 마니또 팔로우 이벤트",
+      "acct": "@maniker.official",
+      "post": "https://www.instagram.com/p/DgGuYjfnPgW/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-02T18:20:00+09:00"
+    },
+    "incheon_waterworks_1202": {
+      "status": "win",
+      "checked_at": "2026-12-02T14:41:00+09:00",
+      "label": "@incheon_waterworks · 하리·수리가 숨겨놓은 비밀 메시지",
+      "acct": "@incheon_waterworks",
+      "post": "https://www.instagram.com/direct/t/17844762341541525/"
+    },
+    "gcaf19_1202": {
+      "status": "win",
+      "checked_at": "2026-12-02T18:03:46+09:00",
+      "label": "@gcaf19 · 경남문화예술진흥원 예술로 기억하다",
+      "acct": "@gcaf19",
+      "post": "https://www.instagram.com/gcaf19/"
+    },
+    "photoism_1202": {
+      "status": "lose",
+      "checked_at": "2026-12-03T19:58:41+09:00",
+      "label": "포토이즘 · 짱구 극장판 기대평 (친구태그)",
+      "acct": "@photoism.kr",
+      "post": "https://www.instagram.com/photoism.kr/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-04T18:15:38+09:00",
+      "unfollow_note": "이미 팔로우 상태 아님"
+    },
+    "hypn_1202": {
+      "status": "lose",
+      "checked_at": "2026-12-03T22:24:01+09:00",
+      "label": "@hypn.official · 숨은 잠옷 찾기 퀴즈",
+      "acct": "@hypn.official",
+      "post": "https://www.instagram.com/p/Df1LzbBhXv2/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-04T18:15:38+09:00"
+    },
+    "cjheritage_1202": {
+      "status": "lose",
+      "checked_at": "2026-12-03T22:24:27+09:00",
+      "label": "@cj.heritage1 · 청주무형유산 도로명주소 퀴즈",
+      "acct": "@cj.heritage1",
+      "post": "https://www.instagram.com/cj.heritage1/p/Dgb3PtJETQO/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-04T18:15:38+09:00"
+    },
+    "flower_culture_1202": {
+      "status": "lose",
+      "checked_at": "2026-12-03T22:25:26+09:00",
+      "label": "@flower_culture_platform · 꽃문화플랫폼 댓글 이벤트",
+      "acct": "@flower_culture_platform",
+      "post": "https://www.instagram.com/flower_culture_platform/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-04T18:15:38+09:00"
+    },
+    "direct_db_1202": {
+      "status": "lose",
+      "checked_at": "2026-12-03T22:27:26+09:00",
+      "label": "@direct_db · DB손해보험다이렉트 빙판길 퀴즈",
+      "acct": "@direct_db",
+      "post": "https://www.instagram.com/direct_db/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-04T18:15:38+09:00"
+    },
+    "dreamseller_1202": {
+      "status": "lose",
+      "checked_at": "2026-12-03T22:28:45+09:00",
+      "label": "@dreamseller_book · 드림셀러 책 추천",
+      "acct": "@dreamseller_book",
+      "post": "https://www.instagram.com/p/Df1i9EJhI8R/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-04T18:15:38+09:00"
+    },
+    "kfsb_1202": {
+      "status": "lose",
+      "checked_at": "2026-12-03T22:29:28+09:00",
+      "label": "@kfsb_official · 저축은행중앙회 이벤트",
+      "acct": "@kfsb_official",
+      "post": "https://www.instagram.com/kfsb_official/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-04T18:15:38+09:00"
+    },
+    "bingsoftlab_1202": {
+      "status": "lose",
+      "checked_at": "2026-12-03T22:30:04+09:00",
+      "label": "@bingsoftlab_b2b · 빙그레 소프트랩",
+      "acct": "@bingsoftlab_b2b",
+      "post": "https://www.instagram.com/bingsoftlab_b2b/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-04T18:15:38+09:00"
+    },
+    "chungbuk_1202": {
+      "status": "lose",
+      "checked_at": "2026-12-03T22:30:39+09:00",
+      "label": "@chungbuk.official · 충북도청 이벤트",
+      "acct": "@chungbuk.official",
+      "post": "https://www.instagram.com/chungbuk.official/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-04T18:15:38+09:00"
+    },
+    "discoverincheon_1202": {
+      "status": "lose",
+      "checked_at": "2026-12-03T22:32:11+09:00",
+      "label": "@discoverincheon · 인천관광공사 이벤트",
+      "acct": "@discoverincheon",
+      "post": "https://www.instagram.com/discoverincheon/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-04T18:15:38+09:00"
+    },
+    "playgeobuk_1202": {
+      "status": "lose",
+      "checked_at": "2026-12-03T22:32:46+09:00",
+      "label": "@play.geobuk · 시흥도시공사 거북섬 스케이트장",
+      "acct": "@play.geobuk",
+      "post": "https://www.instagram.com/play.geobuk/p/DgbNinND-JE/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-04T18:15:38+09:00"
+    },
+    "mofa_1202": {
+      "status": "lose",
+      "checked_at": "2026-12-03T22:33:41+09:00",
+      "label": "@mofa_kr · 외교부 대사관 역할 댓글",
+      "acct": "@mofa_kr",
+      "post": "https://www.instagram.com/p/Df9GBbXhnOT/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-04T18:15:38+09:00"
+    },
+    "ok_hira_1202": {
+      "status": "lose",
+      "checked_at": "2026-12-03T22:34:34+09:00",
+      "label": "@ok_hira · 건강보험심사평가원 2026 SNS 만족도",
+      "acct": "@ok_hira",
+      "post": "https://www.instagram.com/ok_hira/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-04T18:15:38+09:00"
+    },
+    "inno_aca_1202": {
+      "status": "lose",
+      "checked_at": "2026-12-03T22:34:53+09:00",
+      "label": "@inno.aca · 코디세이 SNS 만족도 조사",
+      "acct": "@inno.aca",
+      "post": "https://www.instagram.com/inno.aca/p/Dgb5e7Gj1EA/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-04T18:15:38+09:00"
+    },
+    "kamco_ai_1202": {
+      "status": "lose",
+      "checked_at": "2026-12-03T22:35:12+09:00",
+      "label": "한국자산관리공사 · 캠코 AI 혁신상 축하 댓글",
+      "acct": "@kamco_kiwoomi",
+      "post": "https://www.instagram.com/kamco_kiwoomi/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-04T18:15:38+09:00"
+    },
+    "kwater_1202": {
+      "status": "lose",
+      "checked_at": "2026-12-03T22:36:26+09:00",
+      "label": "한국수자원공사 · 방울이 진실게임",
+      "acct": "@kwater_official",
+      "post": "https://www.instagram.com/kwater__official/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-04T18:15:38+09:00"
+    },
+    "goodibk_1202b": {
+      "status": "lose",
+      "checked_at": "2026-12-05T22:01:46+09:00",
+      "label": "IBK기업은행 · 오브옉트 카메라에 담고 싶은 순간",
+      "acct": "@goodibk",
+      "post": "https://www.instagram.com/p/DgMrXTaBnhL/"
+    },
+    "boohun_quiz_1202": {
+      "status": "lose",
+      "checked_at": "2026-12-05T22:03:32+09:00",
+      "label": "보훈문화 종합 포털 · 11월 퀴즈 이벤트",
+      "acct": "보훈문화포털",
+      "post": "https://culture.mpva.go.kr/intro/ntc/4527"
+    },
+    "hanwha_waterpia_1203": {
+      "status": "lose",
+      "checked_at": "2026-12-05T22:05:43+09:00",
+      "label": "@hanwha_waterpia · 늙크크 지수 댓글 이벤트",
+      "acct": "@hanwha_waterpia",
+      "post": "https://www.instagram.com/p/DgHovwKI5-O/"
+    },
+    "mierofiber_official_1203": {
+      "status": "lose",
+      "checked_at": "2026-12-05T22:06:07+09:00",
+      "label": "미에로화이바 · 수능 응원 댓글",
+      "acct": "@mierofiber.official",
+      "post": "https://www.instagram.com/p/DgGuZQDFb34/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-07T18:10:20+09:00"
+    },
+    "kocca_data_1203": {
+      "status": "lose",
+      "checked_at": "2026-12-05T22:06:51+09:00",
+      "label": "한국콘텐츠진흥원 · 공공데이터 수요조사 설문",
+      "acct": "한국콘텐츠진흥원",
+      "post": "https://www.kocca.kr/kocca/bbs/view/B0000137/2012907.do?menuNo=204802",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-07T18:10:20+09:00",
+      "unfollow_note": "한국콘텐츠진흥원 누리집 설문 — 팔로우한 인스타 계정 없음"
+    },
+    "rising_gangwon_1204": {
+      "status": "lose",
+      "checked_at": "2026-12-05T22:07:16+09:00",
+      "label": "@rising_gangwon · 동트는강원 11월 퀴즈",
+      "acct": "@rising_gangwon",
+      "post": "https://www.instagram.com/rising_gangwon/p/DghVTF5PZ1D/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-07T18:10:20+09:00"
+    },
+    "mogef_youth_quiz_1204": {
+      "status": "lose",
+      "checked_at": "2026-12-05T22:08:02+09:00",
+      "label": "성평등가족부 · 11월 청소년 알바 퀴즈",
+      "acct": "성평등가족부",
+      "post": "https://www.mogef.go.kr/cp/cpr/cp_cpr_s001d.do?mid=gnr200&bbtSn=1000020006",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-07T18:10:20+09:00",
+      "unfollow_note": "@mogefkorea_official은 12/4에 이미 언팔 완료"
+    },
+    "nhlife_1204": {
+      "status": "lose",
+      "checked_at": "2026-12-05T22:08:22+09:00",
+      "label": "@nhlife.official · 2026 내돈내산 어워즈",
+      "acct": "@nhlife.official",
+      "post": "https://www.instagram.com/nhlife.official/p/DghOZwatDzj/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-07T18:10:20+09:00"
+    },
+    "tipa_1204": {
+      "status": "lose",
+      "checked_at": "2026-12-05T22:08:33+09:00",
+      "label": "@tipa_on_kr · SNS 콘텐츠 베스트 PICK",
+      "acct": "@tipa_on_kr",
+      "post": "https://www.instagram.com/p/DggsFzEk5Ko/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-07T18:10:20+09:00"
+    },
+    "ceramic_kocef_1204": {
+      "status": "lose",
+      "checked_at": "2026-12-05T22:08:42+09:00",
+      "label": "@ceramic_kocef · 토야네 도자포차 겨울 간식",
+      "acct": "@ceramic_kocef",
+      "post": "https://www.instagram.com/p/Dgg50rYvIYq/",
+      "unfollowed": true,
+      "unfollowed_at": "2026-12-07T18:10:20+09:00"
+    },
+    "iitp_kr_1207": {
+      "status": "lose",
+      "checked_at": "2026-12-07T18:10:20+09:00",
+      "label": "@iitp.kr · SNS 팔로우 이벤트 (컴포즈 5천 50명)",
+      "acct": "@iitp.kr",
+      "post": "https://www.instagram.com/p/Dgo8y6oj1Wz/",
+      "note": "12/7 발표 명단 50명(아이디 뒤 3자리 마스킹)에 min2lw 없음 — 명단 대조 확정"
+    },
+    "chamimat_1207": {
+      "status": "lose",
+      "checked_at": "2026-12-07T18:10:20+09:00",
+      "label": "@chamimat_official · 참이맛감자탕 김치의 날",
+      "acct": "@chamimat_official",
+      "post": "https://www.instagram.com/p/Df9Fd-ND-ud/",
+      "note": "12/7 당첨자 10명 댓글 발표 — @min2lwkd 없음"
+    },
+    "nabo_quiz_1207": {
+      "status": "lose",
+      "checked_at": "2026-12-07T18:10:20+09:00",
+      "label": "국회예산정책처 · 11월 재정퀴즈",
+      "acct": "국회예산정책처",
+      "post": "https://www.nabo.go.kr/ko/notice/noticeView.do?idx=9576",
+      "note": "12/2 발표 30명 휴대전화 끝 4자리에 1444 없음"
+    },
+    "dongdaemun_sns_1207": {
+      "status": "lose",
+      "checked_at": "2026-12-07T18:12:11+09:00",
+      "label": "동대문구청 · SNS 만족도 이벤트",
+      "acct": "동대문구청",
+      "post": "https://seoulzine.com/15158",
+      "note": "12/7 발표 200명 명단(닉네임·번호 뒤4자리)에 1444 없음 — 서울진 정리 기준, 구청 블로그 원문 확인 권장"
+    },
+    "brita_1208": {
+      "status": "win",
+      "checked_at": "2026-12-08T18:20:00+09:00",
+      "label": "@brita.korea_official · 꿀잠연구소 팝업 소문내기",
+      "acct": "@brita.korea_official",
+      "post": "https://www.instagram.com/p/DgHYebHThL_/"
+    },
+    "brita_1202b": {
+      "status": "lose",
+      "checked_at": "2026-12-08T18:20:00+09:00",
+      "label": "브리타 리프레시 순간 공유",
+      "acct": "@brita.korea_official",
+      "post": "https://www.instagram.com/brita.korea_official/reel/DgJ263qT3dt/"
+    },
+    "gmac_gcf_1207": {
+      "status": "lose",
+      "checked_at": "2026-12-08T18:20:00+09:00",
+      "label": "김포미디어아트센터 · 개관 2주년 이벤트",
+      "acct": "@gmac.gcf",
+      "post": "https://www.gcf.or.kr/gmac/pst/view.do?pst_id=gmac_notice&pst_sn=65"
+    }
   }
- },
- "win_checks": {
-  "seodong_market_1123": {
-   "status": "win",
-   "checked_at": "2026-11-24T16:58:43+09:00",
-   "label": "@seodong.market · 익산 서동시장 먹거리길 명칭 공모",
-   "acct": "@seodong.market",
-   "post": "https://www.instagram.com/p/DgE3ytpFMYe/"
-  },
-  "hwaseong_center_1120": {
-   "status": "win",
-   "checked_at": "2026-11-24T16:58:00+09:00",
-   "label": "화성시중독관리통합지원센터 · 아메리카노 이벤트",
-   "post": "https://www.hsalcohol.kr/"
-  },
-  "changshin_official_1123": {
-   "status": "lose",
-   "unfollowed": true,
-   "checked_at": "2026-11-23T18:00:00+09:00",
-   "label": "@changshin_official · 창신 × 베르크 퀴즈",
-   "acct": "@changshin_official"
-  },
-  "koreaduck_official_1123": {
-   "status": "lose",
-   "checked_at": "2026-11-24T23:55:39+09:00",
-   "label": "@koreaduck_official · 수능 응원 깜짝 댓글 이벤트",
-   "acct": "@koreaduck_official",
-   "post": "https://www.instagram.com/p/DgG1cVTmKMb/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-11-25T18:01:44+09:00"
-  },
-  "all_that_dmz_1124": {
-   "status": "lose",
-   "checked_at": "2026-11-24T23:56:44+09:00",
-   "label": "@all_that_dmz · 평화누리길 기념품 퀴즈",
-   "acct": "@all_that_dmz",
-   "post": "https://www.instagram.com/p/DgHftIIEU5g/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-11-25T18:01:44+09:00"
-  },
-  "dangjin_dsa_1124": {
-   "status": "lose",
-   "checked_at": "2026-11-24T23:57:22+09:00",
-   "label": "@dangjin_dsa · 11월 팔로우 퀴즈 이벤트",
-   "acct": "@dangjin_dsa",
-   "post": "https://www.instagram.com/p/DgHiXfOk-AW/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-11-25T18:01:44+09:00"
-  },
-  "national_fitness_award_1125": {
-   "status": "lose",
-   "checked_at": "2026-11-25T21:31:50+09:00",
-   "label": "@national_fitness_award · 수능 응원 댓글",
-   "acct": "@national_fitness_award",
-   "post": "https://www.instagram.com/p/DfyTd86j-WN/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-11-26T18:04:45+09:00"
-  },
-  "kto_dg_yeojido_1125": {
-   "status": "lose",
-   "checked_at": "2026-11-25T21:32:06+09:00",
-   "label": "@kto_dg.yeojido · 대구경북 아닌 여행지 3곳 찾기",
-   "acct": "@kto_dg.yeojido",
-   "post": "https://www.instagram.com/p/DfyxR7DDcCQ/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-11-26T18:04:45+09:00"
-  },
-  "npstagram_1125": {
-   "status": "lose",
-   "checked_at": "2026-11-25T21:32:32+09:00",
-   "label": "@npstagram · 수능 응원 댓글",
-   "acct": "@npstagram",
-   "post": "https://www.instagram.com/p/Dfyje63nQvq/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-11-26T18:04:45+09:00"
-  },
-  "readinggate_official_1125": {
-   "status": "lose",
-   "checked_at": "2026-11-25T21:32:52+09:00",
-   "label": "@readinggate_official · 11월 정기 이벤트",
-   "acct": "@readinggate_official",
-   "post": "https://www.instagram.com/p/Dfn7t66jBTw/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-11-26T18:04:45+09:00"
-  },
-  "dj_junggu_official_1125": {
-   "status": "lose",
-   "checked_at": "2026-11-25T21:33:25+09:00",
-   "label": "@dj_junggu_official · 대전 중구 고향사랑기부제 돌림판",
-   "acct": "@dj_junggu_official",
-   "post": "https://www.instagram.com/p/Dfito4jOHt3/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-11-26T18:04:45+09:00"
-  },
-  "macc2030_1127": {
-   "status": "lose",
-   "checked_at": "2026-11-28T16:02:21+09:00",
-   "label": "행복청(macc2030) · 2026 만족도 설문조사 이벤트",
-   "acct": "행복청",
-   "post": "https://m.blog.naver.com/macc2030/224494541151",
-   "unfollowed": true,
-   "unfollowed_at": "2026-11-30T18:15:00+09:00",
-   "unfollow_note": "행복청 @happycitysejong_official 팔로우 중이 아니어서 취소 없음"
-  },
-  "mabiksns_1127": {
-   "status": "lose",
-   "checked_at": "2026-11-28T16:03:35+09:00",
-   "label": "@mabiksns · 서천 철새여행 댓글 이벤트",
-   "acct": "@mabiksns",
-   "post": "https://www.instagram.com/p/DgPM1ujM2M-/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-11-30T18:15:00+09:00",
-   "unfollow_note": "@min2lwkd 팔로우 취소 완료"
-  },
-  "hyundains_official_1127": {
-   "status": "lose",
-   "checked_at": "2026-11-28T16:03:36+09:00",
-   "label": "@hyundains_official · 초성 퀴즈(정답 '카무트')",
-   "acct": "@hyundains_official",
-   "post": "https://www.instagram.com/p/DgPRib9ts0k/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-11-30T18:15:00+09:00",
-   "unfollow_note": "@min2lwkd 팔로우 취소 완료"
-  },
-  "hamsoa_1127": {
-   "status": "lose",
-   "checked_at": "2026-11-28T16:03:52+09:00",
-   "label": "@hamsoa · 11월 겨울 필수템 댓글 이벤트",
-   "acct": "@hamsoa",
-   "post": "https://www.instagram.com/p/Df3fXMDCMdM/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-11-30T18:15:00+09:00",
-   "unfollow_note": "@min2lwkd 팔로우 취소 완료"
-  },
-  "jtsavingsbank_1126": {
-   "status": "win",
-   "checked_at": "2026-11-28T16:04:52+09:00",
-   "label": "@jtsavingsbank · 3초 퀴즈 (아동학대 예방)",
-   "acct": "@jtsavingsbank",
-   "post": "https://www.instagram.com/p/Df6amWiH5-X/"
-  },
-  "gimpo_official_1126": {
-   "status": "lose",
-   "checked_at": "2026-11-28T16:05:59+09:00",
-   "label": "@gimpo_official · 김포 가을 단풍 명소 추천",
-   "acct": "@gimpo_official",
-   "post": "https://www.instagram.com/p/DgMoERKPq7v/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-11-30T18:15:00+09:00",
-   "unfollow_note": "팔로우 중이 아니어서 취소 없음"
-  },
-  "hongjjajang_1126": {
-   "status": "lose",
-   "checked_at": "2026-11-28T16:06:15+09:00",
-   "label": "@2026_hongjjajang_official · 수능 응원 댓글",
-   "acct": "@2026_hongjjajang_official",
-   "post": "https://www.instagram.com/p/DgMSekCFaHA/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-11-30T18:15:00+09:00",
-   "unfollow_note": "팔로우 중이 아니어서 취소 없음"
-  },
-  "reb_kr_pr_1125": {
-   "status": "lose",
-   "checked_at": "2026-11-28T16:06:44+09:00",
-   "label": "@reb_kr_pr · SNS 이용자 만족도 조사",
-   "acct": "@reb_kr_pr",
-   "post": "https://www.instagram.com/p/DgKEGSzuhEx/"
-  },
-  "culture_portal_2nd_1130": {
-   "status": "lose",
-   "checked_at": "2026-11-30T13:50:20+09:00",
-   "label": "@culture_portal · 2026 2차 만족도 조사",
-   "acct": "@culture_portal",
-   "post": "https://www.instagram.com/p/DgWMvyOq0nJ/"
-  },
-  "kicet_ceramic_1130": {
-   "status": "lose",
-   "checked_at": "2026-12-01T20:52:48+09:00",
-   "label": "@kicet_ceramic · 압전 세라믹 퀴즈",
-   "acct": "@kicet_ceramic",
-   "post": "https://www.instagram.com/p/DgWLJiBk6qb/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-02T18:20:00+09:00"
-  },
-  "moipkorea_1130": {
-   "status": "lose",
-   "checked_at": "2026-12-01T20:54:15+09:00",
-   "label": "@moipkorea · 숨은 K 찾기 퀴즈",
-   "acct": "@moipkorea",
-   "post": "https://www.instagram.com/p/DgWLMC3halW/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-02T18:20:00+09:00"
-  },
-  "2027nonsanexpo_1130": {
-   "status": "lose",
-   "checked_at": "2026-12-01T20:54:28+09:00",
-   "label": "@2027nonsanexpo · D-100 댓글 이벤트",
-   "acct": "@2027nonsanexpo",
-   "post": "https://www.instagram.com/p/DgWLPzOEn98/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-02T18:20:00+09:00"
-  },
-  "gmcc_gwangju_1130": {
-   "status": "lose",
-   "checked_at": "2026-12-01T20:54:55+09:00",
-   "label": "@gmcc_gwangju · 광주도시공사에게 궁금한 점을 물어봐",
-   "acct": "@gmcc_gwangju",
-   "post": "https://www.instagram.com/p/DgW4XjYExJd/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-02T18:20:00+09:00"
-  },
-  "kihf_korea_official_1130": {
-   "status": "lose",
-   "checked_at": "2026-12-01T20:55:53+09:00",
-   "label": "@kihf_korea_official · 우리 가족에게 보내는 한마디",
-   "acct": "@kihf_korea_official",
-   "post": "https://www.instagram.com/p/DgXBDiikl4j/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-02T18:20:00+09:00"
-  },
-  "mogefkorea_official_1130": {
-   "status": "lose",
-   "checked_at": "2026-12-01T20:56:08+09:00",
-   "label": "@mogefkorea_official · 캐치평등 마인드 그림퀴즈",
-   "acct": "@mogefkorea_official",
-   "post": "https://www.instagram.com/p/DgWSBzwCRiA/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-04T18:15:38+09:00"
-  },
-  "hsmuseum0_1130": {
-   "status": "lose",
-   "checked_at": "2026-12-01T20:56:35+09:00",
-   "label": "@hsmuseum0 · 크리스마스 소원 이벤트",
-   "acct": "@hsmuseum0",
-   "post": "https://www.instagram.com/p/DgWfwjqlgKw/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-02T18:20:00+09:00"
-  },
-  "muju_county_1130": {
-   "status": "lose",
-   "checked_at": "2026-12-01T20:56:47+09:00",
-   "label": "@muju_county · 11월 커피 기프티콘",
-   "acct": "@muju_county",
-   "post": "https://www.instagram.com/p/DgWQrB0xmqB/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-02T18:20:00+09:00"
-  },
-  "together_gg.house_1201": {
-   "status": "lose",
-   "checked_at": "2026-12-01T20:56:56+09:00",
-   "label": "@together_gg.house · 겨울나기 꿀팁",
-   "acct": "@together_gg.house",
-   "post": "https://www.instagram.com/p/DgYqf0uyelB/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-02T18:20:00+09:00"
-  },
-  "ecoi2007_1201": {
-   "status": "lose",
-   "checked_at": "2026-12-01T20:57:06+09:00",
-   "label": "@ecoi2007 · 환경 밸런스게임",
-   "acct": "@ecoi2007",
-   "post": "https://www.instagram.com/p/DgZDy-nqNfx/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-02T18:20:00+09:00"
-  },
-  "atopyzerosuwon_1201": {
-   "status": "lose",
-   "checked_at": "2026-12-01T20:57:15+09:00",
-   "label": "@atopyzerosuwon · 친환경·저탄소 초성퀴즈",
-   "acct": "@atopyzerosuwon",
-   "post": "https://www.instagram.com/p/DgZHUcyE0s4/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-02T18:20:00+09:00"
-  },
-  "incheon_gov_1201": {
-   "status": "lose",
-   "checked_at": "2026-12-01T20:57:49+09:00",
-   "label": "@incheon_gov · 인천 여행 코스 추천",
-   "acct": "@incheon_gov",
-   "post": "https://www.instagram.com/p/DgZm5DOBSsz/"
-  },
-  "acrc0229_1201": {
-   "status": "lose",
-   "checked_at": "2026-12-01T20:58:05+09:00",
-   "label": "@acrc0229 · 눈 오면 걱정되는 곳 댓글",
-   "acct": "@acrc0229",
-   "post": "https://www.instagram.com/p/DgHMNIzE9dx/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-02T18:20:00+09:00"
-  },
-  "maniker_1202": {
-   "status": "lose",
-   "checked_at": "2026-12-02T17:46:41+09:00",
-   "label": "마니커 · 마니또 팔로우 이벤트",
-   "acct": "@maniker.official",
-   "post": "https://www.instagram.com/p/DgGuYjfnPgW/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-02T18:20:00+09:00"
-  },
-  "incheon_waterworks_1202": {
-   "status": "win",
-   "checked_at": "2026-12-02T14:41:00+09:00",
-   "label": "@incheon_waterworks · 하리·수리가 숨겨놓은 비밀 메시지",
-   "acct": "@incheon_waterworks",
-   "post": "https://www.instagram.com/direct/t/17844762341541525/"
-  },
-  "gcaf19_1202": {
-   "status": "win",
-   "checked_at": "2026-12-02T18:03:46+09:00",
-   "label": "@gcaf19 · 경남문화예술진흥원 예술로 기억하다",
-   "acct": "@gcaf19",
-   "post": "https://www.instagram.com/gcaf19/"
-  },
-  "photoism_1202": {
-   "status": "lose",
-   "checked_at": "2026-12-03T19:58:41+09:00",
-   "label": "포토이즘 · 짱구 극장판 기대평 (친구태그)",
-   "acct": "@photoism.kr",
-   "post": "https://www.instagram.com/photoism.kr/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-04T18:15:38+09:00",
-   "unfollow_note": "이미 팔로우 상태 아님"
-  },
-  "hypn_1202": {
-   "status": "lose",
-   "checked_at": "2026-12-03T22:24:01+09:00",
-   "label": "@hypn.official · 숨은 잠옷 찾기 퀴즈",
-   "acct": "@hypn.official",
-   "post": "https://www.instagram.com/p/Df1LzbBhXv2/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-04T18:15:38+09:00"
-  },
-  "cjheritage_1202": {
-   "status": "lose",
-   "checked_at": "2026-12-03T22:24:27+09:00",
-   "label": "@cj.heritage1 · 청주무형유산 도로명주소 퀴즈",
-   "acct": "@cj.heritage1",
-   "post": "https://www.instagram.com/cj.heritage1/p/Dgb3PtJETQO/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-04T18:15:38+09:00"
-  },
-  "flower_culture_1202": {
-   "status": "lose",
-   "checked_at": "2026-12-03T22:25:26+09:00",
-   "label": "@flower_culture_platform · 꽃문화플랫폼 댓글 이벤트",
-   "acct": "@flower_culture_platform",
-   "post": "https://www.instagram.com/flower_culture_platform/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-04T18:15:38+09:00"
-  },
-  "direct_db_1202": {
-   "status": "lose",
-   "checked_at": "2026-12-03T22:27:26+09:00",
-   "label": "@direct_db · DB손해보험다이렉트 빙판길 퀴즈",
-   "acct": "@direct_db",
-   "post": "https://www.instagram.com/direct_db/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-04T18:15:38+09:00"
-  },
-  "dreamseller_1202": {
-   "status": "lose",
-   "checked_at": "2026-12-03T22:28:45+09:00",
-   "label": "@dreamseller_book · 드림셀러 책 추천",
-   "acct": "@dreamseller_book",
-   "post": "https://www.instagram.com/p/Df1i9EJhI8R/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-04T18:15:38+09:00"
-  },
-  "kfsb_1202": {
-   "status": "lose",
-   "checked_at": "2026-12-03T22:29:28+09:00",
-   "label": "@kfsb_official · 저축은행중앙회 이벤트",
-   "acct": "@kfsb_official",
-   "post": "https://www.instagram.com/kfsb_official/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-04T18:15:38+09:00"
-  },
-  "bingsoftlab_1202": {
-   "status": "lose",
-   "checked_at": "2026-12-03T22:30:04+09:00",
-   "label": "@bingsoftlab_b2b · 빙그레 소프트랩",
-   "acct": "@bingsoftlab_b2b",
-   "post": "https://www.instagram.com/bingsoftlab_b2b/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-04T18:15:38+09:00"
-  },
-  "chungbuk_1202": {
-   "status": "lose",
-   "checked_at": "2026-12-03T22:30:39+09:00",
-   "label": "@chungbuk.official · 충북도청 이벤트",
-   "acct": "@chungbuk.official",
-   "post": "https://www.instagram.com/chungbuk.official/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-04T18:15:38+09:00"
-  },
-  "discoverincheon_1202": {
-   "status": "lose",
-   "checked_at": "2026-12-03T22:32:11+09:00",
-   "label": "@discoverincheon · 인천관광공사 이벤트",
-   "acct": "@discoverincheon",
-   "post": "https://www.instagram.com/discoverincheon/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-04T18:15:38+09:00"
-  },
-  "playgeobuk_1202": {
-   "status": "lose",
-   "checked_at": "2026-12-03T22:32:46+09:00",
-   "label": "@play.geobuk · 시흥도시공사 거북섬 스케이트장",
-   "acct": "@play.geobuk",
-   "post": "https://www.instagram.com/play.geobuk/p/DgbNinND-JE/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-04T18:15:38+09:00"
-  },
-  "mofa_1202": {
-   "status": "lose",
-   "checked_at": "2026-12-03T22:33:41+09:00",
-   "label": "@mofa_kr · 외교부 대사관 역할 댓글",
-   "acct": "@mofa_kr",
-   "post": "https://www.instagram.com/p/Df9GBbXhnOT/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-04T18:15:38+09:00"
-  },
-  "ok_hira_1202": {
-   "status": "lose",
-   "checked_at": "2026-12-03T22:34:34+09:00",
-   "label": "@ok_hira · 건강보험심사평가원 2026 SNS 만족도",
-   "acct": "@ok_hira",
-   "post": "https://www.instagram.com/ok_hira/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-04T18:15:38+09:00"
-  },
-  "inno_aca_1202": {
-   "status": "lose",
-   "checked_at": "2026-12-03T22:34:53+09:00",
-   "label": "@inno.aca · 코디세이 SNS 만족도 조사",
-   "acct": "@inno.aca",
-   "post": "https://www.instagram.com/inno.aca/p/Dgb5e7Gj1EA/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-04T18:15:38+09:00"
-  },
-  "kamco_ai_1202": {
-   "status": "lose",
-   "checked_at": "2026-12-03T22:35:12+09:00",
-   "label": "한국자산관리공사 · 캠코 AI 혁신상 축하 댓글",
-   "acct": "@kamco_kiwoomi",
-   "post": "https://www.instagram.com/kamco_kiwoomi/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-04T18:15:38+09:00"
-  },
-  "kwater_1202": {
-   "status": "lose",
-   "checked_at": "2026-12-03T22:36:26+09:00",
-   "label": "한국수자원공사 · 방울이 진실게임",
-   "acct": "@kwater_official",
-   "post": "https://www.instagram.com/kwater__official/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-04T18:15:38+09:00"
-  },
-  "goodibk_1202b": {
-   "status": "lose",
-   "checked_at": "2026-12-05T22:01:46+09:00",
-   "label": "IBK기업은행 · 오브옉트 카메라에 담고 싶은 순간",
-   "acct": "@goodibk",
-   "post": "https://www.instagram.com/p/DgMrXTaBnhL/"
-  },
-  "boohun_quiz_1202": {
-   "status": "lose",
-   "checked_at": "2026-12-05T22:03:32+09:00",
-   "label": "보훈문화 종합 포털 · 11월 퀴즈 이벤트",
-   "acct": "보훈문화포털",
-   "post": "https://culture.mpva.go.kr/intro/ntc/4527"
-  },
-  "hanwha_waterpia_1203": {
-   "status": "lose",
-   "checked_at": "2026-12-05T22:05:43+09:00",
-   "label": "@hanwha_waterpia · 늙크크 지수 댓글 이벤트",
-   "acct": "@hanwha_waterpia",
-   "post": "https://www.instagram.com/p/DgHovwKI5-O/"
-  },
-  "mierofiber_official_1203": {
-   "status": "lose",
-   "checked_at": "2026-12-05T22:06:07+09:00",
-   "label": "미에로화이바 · 수능 응원 댓글",
-   "acct": "@mierofiber.official",
-   "post": "https://www.instagram.com/p/DgGuZQDFb34/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-07T18:10:20+09:00"
-  },
-  "kocca_data_1203": {
-   "status": "lose",
-   "checked_at": "2026-12-05T22:06:51+09:00",
-   "label": "한국콘텐츠진흥원 · 공공데이터 수요조사 설문",
-   "acct": "한국콘텐츠진흥원",
-   "post": "https://www.kocca.kr/kocca/bbs/view/B0000137/2012907.do?menuNo=204802",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-07T18:10:20+09:00",
-   "unfollow_note": "한국콘텐츠진흥원 누리집 설문 — 팔로우한 인스타 계정 없음"
-  },
-  "rising_gangwon_1204": {
-   "status": "lose",
-   "checked_at": "2026-12-05T22:07:16+09:00",
-   "label": "@rising_gangwon · 동트는강원 11월 퀴즈",
-   "acct": "@rising_gangwon",
-   "post": "https://www.instagram.com/rising_gangwon/p/DghVTF5PZ1D/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-07T18:10:20+09:00"
-  },
-  "mogef_youth_quiz_1204": {
-   "status": "lose",
-   "checked_at": "2026-12-05T22:08:02+09:00",
-   "label": "성평등가족부 · 11월 청소년 알바 퀴즈",
-   "acct": "성평등가족부",
-   "post": "https://www.mogef.go.kr/cp/cpr/cp_cpr_s001d.do?mid=gnr200&bbtSn=1000020006",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-07T18:10:20+09:00",
-   "unfollow_note": "@mogefkorea_official은 12/4에 이미 언팔 완료"
-  },
-  "nhlife_1204": {
-   "status": "lose",
-   "checked_at": "2026-12-05T22:08:22+09:00",
-   "label": "@nhlife.official · 2026 내돈내산 어워즈",
-   "acct": "@nhlife.official",
-   "post": "https://www.instagram.com/nhlife.official/p/DghOZwatDzj/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-07T18:10:20+09:00"
-  },
-  "tipa_1204": {
-   "status": "lose",
-   "checked_at": "2026-12-05T22:08:33+09:00",
-   "label": "@tipa_on_kr · SNS 콘텐츠 베스트 PICK",
-   "acct": "@tipa_on_kr",
-   "post": "https://www.instagram.com/p/DggsFzEk5Ko/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-07T18:10:20+09:00"
-  },
-  "ceramic_kocef_1204": {
-   "status": "lose",
-   "checked_at": "2026-12-05T22:08:42+09:00",
-   "label": "@ceramic_kocef · 토야네 도자포차 겨울 간식",
-   "acct": "@ceramic_kocef",
-   "post": "https://www.instagram.com/p/Dgg50rYvIYq/",
-   "unfollowed": true,
-   "unfollowed_at": "2026-12-07T18:10:20+09:00"
-  },
-  "iitp_kr_1207": {
-   "status": "lose",
-   "checked_at": "2026-12-07T18:10:20+09:00",
-   "label": "@iitp.kr · SNS 팔로우 이벤트 (컴포즈 5천 50명)",
-   "acct": "@iitp.kr",
-   "post": "https://www.instagram.com/p/Dgo8y6oj1Wz/",
-   "note": "12/7 발표 명단 50명(아이디 뒤 3자리 마스킹)에 min2lw 없음 — 명단 대조 확정"
-  },
-  "chamimat_1207": {
-   "status": "lose",
-   "checked_at": "2026-12-07T18:10:20+09:00",
-   "label": "@chamimat_official · 참이맛감자탕 김치의 날",
-   "acct": "@chamimat_official",
-   "post": "https://www.instagram.com/p/Df9Fd-ND-ud/",
-   "note": "12/7 당첨자 10명 댓글 발표 — @min2lwkd 없음"
-  },
-  "nabo_quiz_1207": {
-   "status": "lose",
-   "checked_at": "2026-12-07T18:10:20+09:00",
-   "label": "국회예산정책처 · 11월 재정퀴즈",
-   "acct": "국회예산정책처",
-   "post": "https://www.nabo.go.kr/ko/notice/noticeView.do?idx=9576",
-   "note": "12/2 발표 30명 휴대전화 끝 4자리에 1444 없음"
-  },
-  "dongdaemun_sns_1207": {
-   "status": "lose",
-   "checked_at": "2026-12-07T18:12:11+09:00",
-   "label": "동대문구청 · SNS 만족도 이벤트",
-   "acct": "동대문구청",
-   "post": "https://seoulzine.com/15158",
-   "note": "12/7 발표 200명 명단(닉네임·번호 뒤4자리)에 1444 없음 — 서울진 정리 기준, 구청 블로그 원문 확인 권장"
-  },
-  "brita_1208": {
-   "status": "win",
-   "checked_at": "2026-12-08T18:20:00+09:00",
-   "label": "@brita.korea_official · 꿀잠연구소 팝업 소문내기",
-   "acct": "@brita.korea_official",
-   "post": "https://www.instagram.com/p/DgHYebHThL_/"
-  },
-  "brita_1202b": {
-   "status": "lose",
-   "checked_at": "2026-12-08T18:20:00+09:00",
-   "label": "브리타 리프레시 순간 공유",
-   "acct": "@brita.korea_official",
-   "post": "https://www.instagram.com/brita.korea_official/reel/DgJ263qT3dt/"
-  },
-  "gmac_gcf_1207": {
-   "status": "lose",
-   "checked_at": "2026-12-08T18:20:00+09:00",
-   "label": "김포미디어아트센터 · 개관 2주년 이벤트",
-   "acct": "@gmac.gcf",
-   "post": "https://www.gcf.or.kr/gmac/pst/view.do?pst_id=gmac_notice&pst_sn=65"
-  }
- }
 }
