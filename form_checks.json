@@ -2161,6 +2161,38 @@
    "received": true,
    "received_at": "2026-12-11",
    "received_note": "네이버페이 상품권 수령 완료"
+  },
+  "jeonbuk_tour_1210": {
+   "status": "lose",
+   "checked_at": "2026-12-11T18:03:00+09:00",
+   "label": "@jeonbuk_tour · 가로세로 전북 문학여행 퀴즈",
+   "acct": "@jeonbuk_tour",
+   "post": "https://www.instagram.com/p/DgzR-nVkqo_/",
+   "note": "12/11 18:03 당첨자 발표 카드 20명(성함 마스킹+휴대폰 뒤 4자리)에 1444 없음 — 명단 대조 확정"
+  },
+  "at_korea_1204": {
+   "status": "lose",
+   "checked_at": "2026-12-11T18:04:00+09:00",
+   "label": "@at_korea__ · 꽃잎 바디워시 향 선택",
+   "acct": "@at_korea__",
+   "post": "https://www.instagram.com/p/Df6yOizBNY5/",
+   "note": "12/11 해당 게시물 고정 댓글 당첨 12명(자스민 5·로즈 5·본품 1)에 @min2lwkd 없음"
+  },
+  "chukpyeong_1211": {
+   "status": "lose",
+   "checked_at": "2026-12-11T18:05:00+09:00",
+   "label": "@chukpyeong_official · 홍보 만족도 조사",
+   "acct": "@chukpyeong_official",
+   "post": "https://www.instagram.com/p/DgzW1cHjKRS/",
+   "note": "12/11 18:05 발표 카드 두 장 40명 번호(휴대폰 뒤 4자리)에 1444 없음"
+  },
+  "nec1963_1211": {
+   "status": "lose",
+   "checked_at": "2026-12-11T18:11:00+09:00",
+   "label": "중앙선거관리위원회 · 사랑하는 사람에게 보내는 편지",
+   "acct": "@nec1963",
+   "post": "https://www.instagram.com/p/DgZLr4gDxcX/",
+   "note": "12/11 고정 댓글 당첨 15명 명단에 @min2lwkd 없음"
   }
  }
 }
